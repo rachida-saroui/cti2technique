@@ -7,6 +7,38 @@ Extracts MITRE ATT&CK techniques from threat intelligence reports. Each sentence
 gets 20 candidate techniques by retrieval, and an LLM picks the ones the sentence
 describes. No fine-tuning. Evaluated on AnnoCTR, TRAM2, CTI-HAL and CISA advisories (DSC).
 
+## How it works
+
+```mermaid
+flowchart LR
+    A["CTI report"] --> B["Sentences, each with 4 sentences<br/>of context on each side"]
+    B --> C["Retrieve 20 candidate techniques<br/>(ATTACK-BERT over ATT&CK text<br/>and labeled examples)"]
+    C --> D["LLM selects 0 to 3 candidates<br/>(JSON schema: only candidate IDs)"]
+    D -- "unsure between 2 or 3" --> E["Second call with labeled<br/>examples of those techniques"]
+    D --> F["Union over sentences:<br/>techniques of the report"]
+    E --> F
+```
+
+Retrieval searches all 216 ATT&CK Enterprise techniques, so any technique can be predicted,
+including ones without labeled examples. The LLM is not fine-tuned; labeled examples are only
+used for retrieval and for the second call.
+
+## Results
+
+Micro-F1 (%) at document level, parent techniques, open set (any of the 216 Enterprise
+techniques may be predicted). Each benchmark uses labeled examples from its own train split;
+DSC (73 CISA advisories) uses only examples from the other three datasets.
+
+| Model | AnnoCTR | TRAM2 | CTI-HAL | DSC |
+|---|---|---|---|---|
+| Qwen3.8-27B (FP8) | 61.7 | 52.4 | 53.1 | 51.3 |
+| Gemma 4 31B (QAT, 4-bit) | 60.7 | 50.5 | 50.2 | 52.4 |
+| Foundation-Sec-8B-Reasoning | 40.0 | 34.3 | 34.1 | |
+
+On DSC, the released GPT-4o few-shot predictions of TTPFShot reach 37.8 against the same labels.
+Precision, recall, macro-F1 and 95% bootstrap intervals are in `paper/results/main.csv` and
+`paper/results/dsc.csv`; `paper/README.md` lists the other results and how to recompute them.
+
 ## Quickstart
 
 Tested on Linux with Python 3.12, CUDA 13.0 and one NVIDIA A40 (48 GB).
