@@ -10,8 +10,7 @@ python -m paper.tables         # Tables 2-4, ablations, transfer, DSC, sub-techn
 python -m paper.sensitivity    # simple baseline, prompt rules, candidates, retrieval and prompt settings
 python -m paper.errors         # Section 6: false-positive categories, false-negative stages
 python -m experiments.analysis.sentence_level --run-dir runs/tram/qwen38/best   # Section 6: sentence-level scores
-python -m paper.precision      # false positives per report, abstention, Figure (abstention_pr.pdf)
-python -m paper.error_review summary    # blinded review of 100 errors (results/error_review/)
+python -m paper.precision      # false positives per report, abstention operating points
 python -m paper.sok_baseline   # prompts of Büchel et al. with the same LLM (needs their code, below)
 python -m paper.retrieval traces Qwen/Qwen3-Embedding-0.6B Qwen/Qwen3-Embedding-4B   # Figure 2
 python -m experiments.analysis.sok_protocol data/sok/ext_tools/dataset/bosch_test.json runs/annoctr/*/best runs/annoctr/*/sok_space_sub
@@ -92,10 +91,3 @@ Table 9. Their RAG entry embeddings could not be reproduced from the released co
 are embedded again here; the RAG prompts are therefore an adaptation, and score 8 to 9 points
 below their published RAG results with Llama-3.1-8B, while the direct and few-shot prompts are
 within 3 points.
-
-## Blinded error review
-
-`results/error_review/` holds the 100 sampled errors (`items.jsonl`, as shown to the judges), which
-error each item is (`key.jsonl`), the instructions, and the labels of the two judges, both LLMs
-(`judge_a.jsonl`: Claude Opus 5.5, `judge_b.jsonl`: Claude Sonnet 5.5). `python -m paper.error_review
-sample` recreates the sample from `runs/`.
