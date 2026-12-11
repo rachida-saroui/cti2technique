@@ -1,0 +1,10 @@
+system,P,R,micro_f1,micro_ci,macro_f1,macro_ci,tp,fp,fn,share
+AnnoCTR Qwen3.8 (118 labels),58.7,74.8,65.8,"[59.8, 70.6]",60.5,"[53.3, 67.1]",232,163,78,
+AnnoCTR Gemma 4 (118 labels),57.6,77.1,65.9,"[60.8, 70.1]",61.1,"[53.4, 67.9]",239,176,71,
+AnnoCTR Foundation-Sec (118 labels),31.3,83.5,45.6,"[39.8, 50.4]",40.6,"[35.0, 45.8]",259,568,51,
+AnnoCTR Qwen3.8: false positives outside the label set,,,,,,,,215,,24.2
+TRAM2 Qwen3.8 (50 labels),58.7,88.7,70.7,"[65.1, 75.4]",66.2,"[59.8, 72.3]",313,220,40,
+TRAM2 Gemma 4 (50 labels),58.0,88.1,70.0,"[64.4, 74.7]",65.5,"[58.7, 71.7]",311,225,42,
+TRAM2 Foundation-Sec (50 labels),39.0,93.2,55.0,"[48.4, 60.9]",51.3,"[44.4, 58.3]",329,515,24,
+TRAM2 Qwen3.8: false positives outside the label set,,,,,,,,529,,58.4
+TRAM2 Qwen3.8 sub-technique run (50 exact labels),65.8,79.6,72.1,"[66.7, 77.4]",68.9,"[63.5, 74.3]",281,146,72,

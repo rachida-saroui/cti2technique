@@ -1,0 +1,42 @@
+{
+ "precision": 0.3924050632911392,
+ "recall": 0.7515151515151515,
+ "micro_f1": 0.5155925155925156,
+ "macro_f1": 0.45912058868968,
+ "per_document": {
+  "precision": 0.3633904210821732,
+  "recall": 0.7085495250091524,
+  "f1": 0.45912058868968
+ },
+ "documents": 14,
+ "timing": {
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "setup_seconds": 23.2,
+  "documents": 14,
+  "sentences": 1578,
+  "total_seconds": 3057.6,
+  "seconds_per_document": {
+   "mean": 218.4,
+   "median": 125.959
+  },
+  "seconds_per_sentence": {
+   "mean": 14.612,
+   "median": 11.256
+  },
+  "llm_calls": 1685,
+  "llm_calls_per_sentence": 1.068,
+  "concurrent_sentences": 8
+ },
+ "examples": {
+  "source": "own",
+  "rare_below": null,
+  "examples": 521,
+  "dropped_as_eval_duplicates": {
+   "cti_hal": 0
+  },
+  "examples_by_source": {
+   "cti_hal": 521
+  },
+  "techniques": 90
+ }
+}

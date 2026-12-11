@@ -1,0 +1,9 @@
+Sample report (written for this example, not a real incident)
+
+The intrusion began with a spearphishing email that carried a malicious Word document as an attachment. When the victim opened the document and enabled macros, a PowerShell script downloaded a second-stage loader from a remote server.
+
+The loader created a scheduled task so that it would run again every time the user logged on. It then injected its payload into a legitimate svchost.exe process to avoid detection.
+
+The attackers ran Mimikatz to dump credentials from LSASS memory and used the stolen administrator account to connect to other hosts over Remote Desktop Protocol.
+
+Before leaving, they compressed sensitive documents into a password-protected RAR archive and uploaded it to the command and control server over HTTPS.

@@ -1,0 +1,54 @@
+{
+ "precision": 0.16882183908045978,
+ "recall": 0.7078313253012049,
+ "micro_f1": 0.2726218097447796,
+ "macro_f1": 0.2521422509392719,
+ "per_document": {
+  "precision": 0.15816959130121616,
+  "recall": 0.7111708144796379,
+  "f1": 0.2521422509392719
+ },
+ "documents": 34,
+ "parent_level": {
+  "precision": 0.2745694022289767,
+  "recall": 0.8162650602409639,
+  "micro_f1": 0.41091736163760423,
+  "macro_f1": 0.3728259514642072,
+  "per_document": {
+   "precision": 0.2557696519128404,
+   "recall": 0.7956403074050132,
+   "f1": 0.3728259514642072
+  },
+  "documents": 34
+ },
+ "timing": {
+  "gpu": "NVIDIA A40",
+  "setup_seconds": 23.2,
+  "documents": 34,
+  "sentences": 2155,
+  "total_seconds": 6463.0,
+  "seconds_per_document": {
+   "mean": 190.089,
+   "median": 153.043
+  },
+  "seconds_per_sentence": {
+   "mean": 21.957,
+   "median": 19.867
+  },
+  "llm_calls": 2187,
+  "llm_calls_per_sentence": 1.015,
+  "concurrent_sentences": 8
+ },
+ "examples": {
+  "source": "own",
+  "rare_below": null,
+  "examples": 1648,
+  "dropped_as_eval_duplicates": {
+   "annoctr": 15
+  },
+  "examples_by_source": {
+   "annoctr": 1648
+  },
+  "techniques": 121
+ }
+}

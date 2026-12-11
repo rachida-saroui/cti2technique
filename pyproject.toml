@@ -1,0 +1,35 @@
+[project]
+name = "cti2technique"
+version = "1.0.0"
+description = "Extract MITRE ATT&CK techniques from CTI reports with retrieval and constrained LLM generation."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "faiss-cpu>=1.13.2",
+    "jsonschema",
+    "numpy",
+    "openai>=2.0",
+    "sentence-transformers>=5.5.0",
+    "torch>=2.0",
+    "transformers>=5.0",
+]
+
+[project.optional-dependencies]
+serve = ["vllm>=0.21.0"]
+analysis = ["matplotlib", "pandas"]
+cti_hal = ["nltk", "pymupdf"]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["cti2technique*", "experiments*"]
+
+[tool.setuptools.package-data]
+cti2technique = ["resources/*.json", "resources/hints/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

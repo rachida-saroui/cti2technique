@@ -1,0 +1,694 @@
+{
+ "source": "experiments/mine_hint_pairs.py --min-docs 2 on the trace of a run over all 70 AnnoCTR train documents: Qwen3.8-27B-FP8, single-vector retrieval over ATT&CK descriptions only (no train examples), no few-shot, NLI, grounding or hints, context window 4, Enterprise+Mobile+ICS knowledge base; made with an earlier version of this code.",
+ "pairs": [
+  {
+   "pair": [
+    "T1204",
+    "T1566"
+   ],
+   "train_documents": [
+    "lab52_2020-02-18_the-role-of-china-in",
+    "proofpoint_2021-05-03_new-variant-buer-loader-written",
+    "proofpoint_2021-07-01_malware-masquerades-privacy-tool",
+    "quoteintelligence_2019-01-21_new-evidence-might-link-lazarus",
+    "quoteintelligence_2020-09-22_apt28-zebrocy-malware-campaign-nato",
+    "zscaler_2020-07-17_new-voicemail-themed-phishing-attacks",
+    "zscaler_2020-09-29_spear-phishing-campaign-delivers-buer",
+    "zscaler_2020-09-29_targeted-attacks-oil-and-gas",
+    "zscaler_2021-01-29_did-covid-cancel-christmas-cybercriminals",
+    "zscaler_2021-02-09_discord-cdn-popular-choice-hosting",
+    "zscaler_2021-05-05_catching-rats-over-custom-protocols"
+   ]
+  },
+  {
+   "pair": [
+    "T1566",
+    "T1672"
+   ],
+   "train_documents": [
+    "intel471_2021-04-07_ettersilent-maldoc-builder-macro-trickbot",
+    "lab52_2020-02-18_the-role-of-china-in",
+    "proofpoint_2021-05-03_new-variant-buer-loader-written",
+    "proofpoint_2021-08-31_bec-taxonomy-advance-fee-fraud",
+    "zscaler_2020-07-17_new-voicemail-themed-phishing-attacks",
+    "zscaler_2020-09-29_targeted-attacks-oil-and-gas",
+    "zscaler_2021-01-29_did-covid-cancel-christmas-cybercriminals"
+   ]
+  },
+  {
+   "pair": [
+    "T1027",
+    "T1059"
+   ],
+   "train_documents": [
+    "lab52_2019-04-02_wirte-group-attacking-the-middle",
+    "proofpoint_2021-07-28_i-knew-you-were-trouble",
+    "quoteintelligence_2018-11-29_golden-chickens-uncovering-a-malware",
+    "quoteintelligence_2020-08-07_blackwater-malware-leveraging-beirut-tragedy",
+    "zscaler_2020-07-17_new-voicemail-themed-phishing-attacks",
+    "zscaler_2020-09-29_targeted-attacks-oil-and-gas"
+   ]
+  },
+  {
+   "pair": [
+    "T1059",
+    "T1204"
+   ],
+   "train_documents": [
+    "intel471_2020-03-26_analysis-of-an-attempted-attack",
+    "intel471_2021-04-07_ettersilent-maldoc-builder-macro-trickbot",
+    "lab52_2020-02-18_the-role-of-china-in",
+    "proofpoint_2021-06-24_jssloader-recoded-and-reloaded",
+    "zscaler_2020-07-17_new-voicemail-themed-phishing-attacks",
+    "zscaler_2021-01-29_did-covid-cancel-christmas-cybercriminals"
+   ]
+  },
+  {
+   "pair": [
+    "T1189",
+    "T1566"
+   ],
+   "train_documents": [
+    "lab52_2019-05-30_leviathan-geostrategy-and-ttp-technical",
+    "proofpoint_2021-05-26_bazaflix-bazaloader-fakes-movie-streaming",
+    "proofpoint_2021-06-29_cobalt-strike-favorite-tool-apt",
+    "quoteintelligence_2018-11-29_golden-chickens-uncovering-a-malware",
+    "zscaler_2020-07-10_deep-dive-m00nd3v-logger",
+    "zscaler_2020-09-29_spear-phishing-campaign-delivers-buer"
+   ]
+  },
+  {
+   "pair": [
+    "T1027",
+    "T1140"
+   ],
+   "train_documents": [
+    "zscaler_2020-07-10_deep-dive-m00nd3v-logger",
+    "zscaler_2020-09-29_targeted-attacks-oil-and-gas",
+    "zscaler_2021-03-30_ares-malware-grandson-kronos-banking",
+    "zscaler_2021-04-14_look-hydrojiin-campaign",
+    "zscaler_2021-05-11_magecart-attacks-2021"
+   ]
+  },
+  {
+   "pair": [
+    "T1036",
+    "T1566"
+   ],
+   "train_documents": [
+    "proofpoint_2021-05-03_new-variant-buer-loader-written",
+    "quoteintelligence_2020-09-22_apt28-zebrocy-malware-campaign-nato",
+    "quoteintelligence_2021-01-06_reconhellcat-uses-nist-theme-as",
+    "zscaler_2020-09-29_targeted-attacks-oil-and-gas",
+    "zscaler_2021-01-29_did-covid-cancel-christmas-cybercriminals"
+   ]
+  },
+  {
+   "pair": [
+    "T1027",
+    "T1132"
+   ],
+   "train_documents": [
+    "intel471_2020-11-16_ransomware-as-a-service-2020",
+    "zscaler_2020-06-26_taurus-new-stealer-town",
+    "zscaler_2021-04-14_look-hydrojiin-campaign",
+    "zscaler_2021-05-11_magecart-attacks-2021"
+   ]
+  },
+  {
+   "pair": [
+    "T1041",
+    "T1048"
+   ],
+   "train_documents": [
+    "proofpoint_2021-07-28_i-knew-you-were-trouble",
+    "zscaler_2020-07-10_deep-dive-m00nd3v-logger",
+    "zscaler_2021-02-09_discord-cdn-popular-choice-hosting",
+    "zscaler_2021-05-05_catching-rats-over-custom-protocols"
+   ]
+  },
+  {
+   "pair": [
+    "T1041",
+    "T1082"
+   ],
+   "train_documents": [
+    "proofpoint_2021-06-24_jssloader-recoded-and-reloaded",
+    "zscaler_2020-07-10_deep-dive-m00nd3v-logger",
+    "zscaler_2020-08-14_purplewave-new-infostealer-russia",
+    "zscaler_2021-05-05_catching-rats-over-custom-protocols"
+   ]
+  },
+  {
+   "pair": [
+    "T1055",
+    "T1620"
+   ],
+   "train_documents": [
+    "intel471_2020-12-18_ta505-get2-loader-malware-december",
+    "lab52_2019-09-26_ongoing-njrat-campaign-against-middle",
+    "lab52_2020-03-23_apt-c-36-new-anti",
+    "zscaler_2020-06-26_taurus-new-stealer-town"
+   ]
+  },
+  {
+   "pair": [
+    "T1059",
+    "T1137"
+   ],
+   "train_documents": [
+    "intel471_2020-03-26_analysis-of-an-attempted-attack",
+    "proofpoint_2021-04-15_threat-actors-pair-tax-themed",
+    "proofpoint_2021-05-03_new-variant-buer-loader-written",
+    "quoteintelligence_2018-11-29_golden-chickens-uncovering-a-malware"
+   ]
+  },
+  {
+   "pair": [
+    "T1105",
+    "T1608"
+   ],
+   "train_documents": [
+    "intel471_2020-03-26_analysis-of-an-attempted-attack",
+    "proofpoint_2021-06-22_ransomware-insights-proofpoints-senior-director",
+    "proofpoint_2021-06-29_cobalt-strike-favorite-tool-apt",
+    "zscaler_2021-01-29_did-covid-cancel-christmas-cybercriminals"
+   ]
+  },
+  {
+   "pair": [
+    "T1105",
+    "T1620"
+   ],
+   "train_documents": [
+    "intel471_2020-12-18_ta505-get2-loader-malware-december",
+    "zscaler_2020-07-10_deep-dive-m00nd3v-logger",
+    "zscaler_2020-08-14_purplewave-new-infostealer-russia",
+    "zscaler_2021-03-30_ares-malware-grandson-kronos-banking"
+   ]
+  },
+  {
+   "pair": [
+    "T1005",
+    "T1217"
+   ],
+   "train_documents": [
+    "quoteintelligence_2021-01-06_reconhellcat-uses-nist-theme-as",
+    "zscaler_2020-08-14_purplewave-new-infostealer-russia",
+    "zscaler_2021-02-09_discord-cdn-popular-choice-hosting"
+   ]
+  },
+  {
+   "pair": [
+    "T1027",
+    "T1105"
+   ],
+   "train_documents": [
+    "quoteintelligence_2020-04-20_winnti-group-insights-from-the",
+    "quoteintelligence_2020-08-07_blackwater-malware-leveraging-beirut-tragedy",
+    "zscaler_2021-04-14_look-hydrojiin-campaign"
+   ]
+  },
+  {
+   "pair": [
+    "T1041",
+    "T1059"
+   ],
+   "train_documents": [
+    "intel471_2021-02-23_bulletproof-hosting-yalishanda-ransomware-banking",
+    "zscaler_2021-05-05_catching-rats-over-custom-protocols",
+    "zscaler_2021-05-11_magecart-attacks-2021"
+   ]
+  },
+  {
+   "pair": [
+    "T1041",
+    "T1071"
+   ],
+   "train_documents": [
+    "quoteintelligence_2021-01-06_reconhellcat-uses-nist-theme-as",
+    "zscaler_2020-07-10_deep-dive-m00nd3v-logger",
+    "zscaler_2021-05-05_catching-rats-over-custom-protocols"
+   ]
+  },
+  {
+   "pair": [
+    "T1048",
+    "T1071"
+   ],
+   "train_documents": [
+    "proofpoint_2021-07-28_i-knew-you-were-trouble",
+    "zscaler_2020-07-10_deep-dive-m00nd3v-logger",
+    "zscaler_2021-05-05_catching-rats-over-custom-protocols"
+   ]
+  },
+  {
+   "pair": [
+    "T1056",
+    "T1059"
+   ],
+   "train_documents": [
+    "intel471_2021-01-15_solarwinds-supply-chain-attack-iran",
+    "proofpoint_2021-05-18_threat-actors-exploit-microsoft-and",
+    "zscaler_2020-07-17_new-voicemail-themed-phishing-attacks"
+   ]
+  },
+  {
+   "pair": [
+    "T1071",
+    "T1568"
+   ],
+   "train_documents": [
+    "quoteintelligence_2020-04-20_winnti-group-insights-from-the",
+    "quoteintelligence_2020-08-07_blackwater-malware-leveraging-beirut-tragedy",
+    "quoteintelligence_2021-01-06_reconhellcat-uses-nist-theme-as"
+   ]
+  },
+  {
+   "pair": [
+    "T1105",
+    "T1219"
+   ],
+   "train_documents": [
+    "lab52_2019-05-16_winnti-group-geostrategic-analysis-and",
+    "proofpoint_2021-06-29_cobalt-strike-favorite-tool-apt",
+    "zscaler_2021-03-30_ares-malware-grandson-kronos-banking"
+   ]
+  },
+  {
+   "pair": [
+    "T1217",
+    "T1555"
+   ],
+   "train_documents": [
+    "zscaler_2020-06-26_taurus-new-stealer-town",
+    "zscaler_2020-08-14_purplewave-new-infostealer-russia",
+    "zscaler_2021-02-09_discord-cdn-popular-choice-hosting"
+   ]
+  },
+  {
+   "pair": [
+    "T1486",
+    "T1650"
+   ],
+   "train_documents": [
+    "intel471_2020-11-16_ransomware-as-a-service-2020",
+    "intel471_2020-12-01_ransomware-attack-access-merchants-infostealer",
+    "proofpoint_2021-06-22_ransomware-insights-proofpoints-senior-director"
+   ]
+  },
+  {
+   "pair": [
+    "T1486",
+    "T1657"
+   ],
+   "train_documents": [
+    "intel471_2020-11-16_ransomware-as-a-service-2020",
+    "intel471_2020-12-01_ransomware-attack-access-merchants-infostealer",
+    "proofpoint_2021-06-22_ransomware-insights-proofpoints-senior-director"
+   ]
+  },
+  {
+   "pair": [
+    "T1498",
+    "T1499"
+   ],
+   "train_documents": [
+    "intel471_2020-10-13_travelex-ddos-attack-lazarus-group",
+    "intel471_2020-12-10_china-cybercrime-undergrond-deepmix-tea",
+    "proofpoint_2021-06-10_ransom-ddos-extortion-actor-fancy"
+   ]
+  },
+  {
+   "pair": [
+    "T1560",
+    "T1566"
+   ],
+   "train_documents": [
+    "quoteintelligence_2020-08-07_blackwater-malware-leveraging-beirut-tragedy",
+    "zscaler_2020-09-29_targeted-attacks-oil-and-gas",
+    "zscaler_2021-01-29_did-covid-cancel-christmas-cybercriminals"
+   ]
+  },
+  {
+   "pair": [
+    "T1001",
+    "T1027"
+   ],
+   "train_documents": [
+    "lab52_2019-05-16_winnti-group-geostrategic-analysis-and",
+    "quoteintelligence_2020-04-20_winnti-group-insights-from-the"
+   ]
+  },
+  {
+   "pair": [
+    "T1003",
+    "T1041"
+   ],
+   "train_documents": [
+    "zscaler_2020-07-10_deep-dive-m00nd3v-logger",
+    "zscaler_2021-03-30_ares-malware-grandson-kronos-banking"
+   ]
+  },
+  {
+   "pair": [
+    "T1003",
+    "T1486"
+   ],
+   "train_documents": [
+    "proofpoint_2021-06-29_cobalt-strike-favorite-tool-apt",
+    "zscaler_2021-01-08_ransomware-delivered-using-rdp-brute"
+   ]
+  },
+  {
+   "pair": [
+    "T1005",
+    "T1012"
+   ],
+   "train_documents": [
+    "proofpoint_2021-07-28_i-knew-you-were-trouble",
+    "zscaler_2020-08-14_purplewave-new-infostealer-russia"
+   ]
+  },
+  {
+   "pair": [
+    "T1005",
+    "T1083"
+   ],
+   "train_documents": [
+    "zscaler_2020-07-10_deep-dive-m00nd3v-logger",
+    "zscaler_2021-03-30_ares-malware-grandson-kronos-banking"
+   ]
+  },
+  {
+   "pair": [
+    "T1036",
+    "T1204"
+   ],
+   "train_documents": [
+    "intel471_2021-04-07_ettersilent-maldoc-builder-macro-trickbot",
+    "lab52_2019-04-02_wirte-group-attacking-the-middle"
+   ]
+  },
+  {
+   "pair": [
+    "T1037",
+    "T1547"
+   ],
+   "train_documents": [
+    "zscaler_2020-07-10_deep-dive-m00nd3v-logger",
+    "zscaler_2021-01-08_ransomware-delivered-using-rdp-brute"
+   ]
+  },
+  {
+   "pair": [
+    "T1041",
+    "T1056"
+   ],
+   "train_documents": [
+    "zscaler_2020-07-10_deep-dive-m00nd3v-logger",
+    "zscaler_2021-03-30_ares-malware-grandson-kronos-banking"
+   ]
+  },
+  {
+   "pair": [
+    "T1041",
+    "T1132"
+   ],
+   "train_documents": [
+    "quoteintelligence_2021-01-06_reconhellcat-uses-nist-theme-as",
+    "zscaler_2020-07-10_deep-dive-m00nd3v-logger"
+   ]
+  },
+  {
+   "pair": [
+    "T1041",
+    "T1555"
+   ],
+   "train_documents": [
+    "zscaler_2021-03-30_ares-malware-grandson-kronos-banking",
+    "zscaler_2021-04-14_look-hydrojiin-campaign"
+   ]
+  },
+  {
+   "pair": [
+    "T1041",
+    "T1567"
+   ],
+   "train_documents": [
+    "zscaler_2020-08-14_purplewave-new-infostealer-russia",
+    "zscaler_2021-05-11_magecart-attacks-2021"
+   ]
+  },
+  {
+   "pair": [
+    "T1056",
+    "T1598"
+   ],
+   "train_documents": [
+    "proofpoint_2021-07-13_operation-spoofedscholars-conversation-ta453",
+    "proofpoint_2021-08-24_delta-variant-spreads-covid-19"
+   ]
+  },
+  {
+   "pair": [
+    "T1056",
+    "T1606"
+   ],
+   "train_documents": [
+    "proofpoint_2021-05-18_threat-actors-exploit-microsoft-and",
+    "proofpoint_2021-07-13_operation-spoofedscholars-conversation-ta453"
+   ]
+  },
+  {
+   "pair": [
+    "T1059",
+    "T1071"
+   ],
+   "train_documents": [
+    "zscaler_2021-03-30_ares-malware-grandson-kronos-banking",
+    "zscaler_2021-05-05_catching-rats-over-custom-protocols"
+   ]
+  },
+  {
+   "pair": [
+    "T1059",
+    "T1105"
+   ],
+   "train_documents": [
+    "proofpoint_2021-06-24_jssloader-recoded-and-reloaded",
+    "proofpoint_2021-06-29_cobalt-strike-favorite-tool-apt"
+   ]
+  },
+  {
+   "pair": [
+    "T1059",
+    "T1140"
+   ],
+   "train_documents": [
+    "zscaler_2020-06-26_taurus-new-stealer-town",
+    "zscaler_2020-09-29_targeted-attacks-oil-and-gas"
+   ]
+  },
+  {
+   "pair": [
+    "T1070",
+    "T1562"
+   ],
+   "train_documents": [
+    "zscaler_2020-07-10_deep-dive-m00nd3v-logger",
+    "zscaler_2021-02-09_discord-cdn-popular-choice-hosting"
+   ]
+  },
+  {
+   "pair": [
+    "T1071",
+    "T1102"
+   ],
+   "train_documents": [
+    "quoteintelligence_2019-01-21_new-evidence-might-link-lazarus",
+    "quoteintelligence_2020-08-07_blackwater-malware-leveraging-beirut-tragedy"
+   ]
+  },
+  {
+   "pair": [
+    "T1071",
+    "T1571"
+   ],
+   "train_documents": [
+    "lab52_2019-04-02_wirte-group-attacking-the-middle",
+    "zscaler_2021-05-05_catching-rats-over-custom-protocols"
+   ]
+  },
+  {
+   "pair": [
+    "T1071",
+    "T1573"
+   ],
+   "train_documents": [
+    "zscaler_2021-04-14_look-hydrojiin-campaign",
+    "zscaler_2021-05-05_catching-rats-over-custom-protocols"
+   ]
+  },
+  {
+   "pair": [
+    "T1102",
+    "T1566"
+   ],
+   "train_documents": [
+    "lab52_2020-01-15_apt-c-36-recent-activity",
+    "zscaler_2021-02-09_discord-cdn-popular-choice-hosting"
+   ]
+  },
+  {
+   "pair": [
+    "T1105",
+    "T1486"
+   ],
+   "train_documents": [
+    "proofpoint_2021-05-03_new-variant-buer-loader-written",
+    "proofpoint_2021-08-24_delta-variant-spreads-covid-19"
+   ]
+  },
+  {
+   "pair": [
+    "T1105",
+    "T1566"
+   ],
+   "train_documents": [
+    "intel471_2020-07-08_irans-domestic-espionage",
+    "zscaler_2020-09-29_spear-phishing-campaign-delivers-buer"
+   ]
+  },
+  {
+   "pair": [
+    "T1112",
+    "T1547"
+   ],
+   "train_documents": [
+    "intel471_2020-05-04_changes-in-revil-ransomware-version",
+    "lab52_2019-05-16_winnti-group-geostrategic-analysis-and"
+   ]
+  },
+  {
+   "pair": [
+    "T1114",
+    "T1566"
+   ],
+   "train_documents": [
+    "lab52_2019-05-30_leviathan-geostrategy-and-ttp-technical",
+    "zscaler_2021-01-29_did-covid-cancel-christmas-cybercriminals"
+   ]
+  },
+  {
+   "pair": [
+    "T1140",
+    "T1620"
+   ],
+   "train_documents": [
+    "lab52_2020-03-23_apt-c-36-new-anti",
+    "zscaler_2020-09-29_targeted-attacks-oil-and-gas"
+   ]
+  },
+  {
+   "pair": [
+    "T1190",
+    "T1210"
+   ],
+   "train_documents": [
+    "intel471_2020-08-12_prioritizing-critical-vulnerabilities-a-threat",
+    "intel471_2020-11-16_ransomware-as-a-service-2020"
+   ]
+  },
+  {
+   "pair": [
+    "T1497",
+    "T1622"
+   ],
+   "train_documents": [
+    "zscaler_2020-07-10_deep-dive-m00nd3v-logger",
+    "zscaler_2021-03-30_ares-malware-grandson-kronos-banking"
+   ]
+  },
+  {
+   "pair": [
+    "T1534",
+    "T1566"
+   ],
+   "train_documents": [
+    "intel471_2020-07-08_irans-domestic-espionage",
+    "zscaler_2021-01-29_did-covid-cancel-christmas-cybercriminals"
+   ]
+  },
+  {
+   "pair": [
+    "T1539",
+    "T1606"
+   ],
+   "train_documents": [
+    "zscaler_2020-08-14_purplewave-new-infostealer-russia",
+    "zscaler_2021-02-09_discord-cdn-popular-choice-hosting"
+   ]
+  },
+  {
+   "pair": [
+    "T1543",
+    "T1569"
+   ],
+   "train_documents": [
+    "intel471_2020-05-04_changes-in-revil-ransomware-version",
+    "lab52_2019-05-16_winnti-group-geostrategic-analysis-and"
+   ]
+  },
+  {
+   "pair": [
+    "T1555",
+    "T1606"
+   ],
+   "train_documents": [
+    "zscaler_2021-01-29_did-covid-cancel-christmas-cybercriminals",
+    "zscaler_2021-04-14_look-hydrojiin-campaign"
+   ]
+  },
+  {
+   "pair": [
+    "T1566",
+    "T1585"
+   ],
+   "train_documents": [
+    "proofpoint_2021-07-28_i-knew-you-were-trouble",
+    "zscaler_2020-09-29_targeted-attacks-oil-and-gas"
+   ]
+  },
+  {
+   "pair": [
+    "T1566",
+    "T1598"
+   ],
+   "train_documents": [
+    "proofpoint_2021-07-13_operation-spoofedscholars-conversation-ta453",
+    "zscaler_2020-07-17_new-voicemail-themed-phishing-attacks"
+   ]
+  },
+  {
+   "pair": [
+    "T1566",
+    "T1606"
+   ],
+   "train_documents": [
+    "proofpoint_2021-05-18_threat-actors-exploit-microsoft-and",
+    "proofpoint_2021-08-24_delta-variant-spreads-covid-19"
+   ]
+  },
+  {
+   "pair": [
+    "T1566",
+    "T1656"
+   ],
+   "train_documents": [
+    "proofpoint_2021-05-06_bec-taxonomy-invoice-fraud",
+    "proofpoint_2021-08-31_bec-taxonomy-advance-fee-fraud"
+   ]
+  }
+ ]
+}

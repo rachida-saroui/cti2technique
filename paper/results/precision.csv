@@ -1,0 +1,4 @@
+dataset,fp_median,fp_q1,fp_q3,fp_max,fp_per_10_sentences,spearman_fp_length,fp_share_worst_20pct
+AnnoCTR,6.0,4.0,8.25,13,1.01,0.43,31.6
+TRAM2,16,12.0,22.0,36,1.64,0.78,30.4
+CTI-HAL,11.5,8.0,16.75,30,1.24,0.69,32.1

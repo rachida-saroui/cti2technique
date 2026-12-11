@@ -1,0 +1,468 @@
+{
+  "test": {
+    "intel471_2021-07-14_how-cybercriminals-create-turbulence-for": {
+      "techniques": [
+        "T1021",
+        "T1190",
+        "T1195",
+        "T1486",
+        "T1491"
+      ]
+    },
+    "intel471_2021-07-28_ransomware-as-a-service-fivehands": {
+      "techniques": [
+        "T1105",
+        "T1190",
+        "T1486",
+        "T1497",
+        "T1499",
+        "T1566"
+      ]
+    },
+    "intel471_2021-08-18_information-stealer-ransomware-account-takeover": {
+      "techniques": [
+        "T1105",
+        "T1189",
+        "T1486",
+        "T1496",
+        "T1499",
+        "T1566",
+        "T1631"
+      ]
+    },
+    "intel471_2021-08-23_shinyhunters-data-breach-mitre-attack": {
+      "techniques": [
+        "T1072",
+        "T1078",
+        "T1195",
+        "T1210",
+        "T1213",
+        "T1486",
+        "T1528",
+        "T1530",
+        "T1566",
+        "T1567",
+        "T1580",
+        "T1589",
+        "T1598"
+      ]
+    },
+    "intel471_2021-09-09_groove-gang-ransomware-babuk-revil": {
+      "techniques": [
+        "T1003",
+        "T1021",
+        "T1046",
+        "T1053",
+        "T1059",
+        "T1068",
+        "T1078",
+        "T1087",
+        "T1110",
+        "T1135",
+        "T1189",
+        "T1190",
+        "T1195",
+        "T1210",
+        "T1482",
+        "T1486",
+        "T1537",
+        "T1562",
+        "T1567",
+        "T1589"
+      ]
+    },
+    "intel471_2021-09-30_public-sector-cybersecurity-threats-2021": {
+      "techniques": [
+        "T1189",
+        "T1190",
+        "T1195",
+        "T1486",
+        "T1566"
+      ]
+    },
+    "intel471_2021-11-02_shipping-companies-ransomware-credentials": {
+      "techniques": [
+        "T1021",
+        "T1190",
+        "T1212",
+        "T1486"
+      ]
+    },
+    "intel471_2021-12-09_emotet-returns-december-2021": {
+      "techniques": [
+        "T1001",
+        "T1027",
+        "T1041",
+        "T1055",
+        "T1057",
+        "T1059",
+        "T1110",
+        "T1114",
+        "T1189",
+        "T1218",
+        "T1566",
+        "T1573",
+        "T1606",
+        "T1623"
+      ]
+    },
+    "lab52_2020-08-26_a-twisted-malware-infection-chain": {
+      "techniques": [
+        "T1027",
+        "T1041",
+        "T1053",
+        "T1055",
+        "T1059",
+        "T1105",
+        "T1115",
+        "T1140",
+        "T1204",
+        "T1218",
+        "T1497",
+        "T1547",
+        "T1555",
+        "T1562",
+        "T1566",
+        "T1620"
+      ]
+    },
+    "lab52_2021-04-29_chimera-apt-updates-on-its": {
+      "techniques": [
+        "T1027",
+        "T1036",
+        "T1059",
+        "T1071",
+        "T1083",
+        "T1547"
+      ]
+    },
+    "lab52_2021-05-17_literature-lover-targeting-colombia-with": {
+      "techniques": [
+        "T1027",
+        "T1055",
+        "T1059",
+        "T1105",
+        "T1547",
+        "T1562",
+        "T1566"
+      ]
+    },
+    "lab52_2021-07-05_quick-review-of-babuk-ransomware": {
+      "techniques": [
+        "T1486"
+      ]
+    },
+    "lab52_2022-01-10_tokyox-dll-side-loading-an": {
+      "techniques": [
+        "T1055",
+        "T1071",
+        "T1129",
+        "T1140",
+        "T1204",
+        "T1546",
+        "T1574",
+        "T1620"
+      ]
+    },
+    "lab52_2022-01-12_tokyox-dll-side-loading-an": {
+      "techniques": [
+        "T1005",
+        "T1033",
+        "T1041",
+        "T1049",
+        "T1059",
+        "T1070",
+        "T1082",
+        "T1083",
+        "T1105",
+        "T1574"
+      ]
+    },
+    "lab52_2022-01-24_new-transparentribe-operation-targeting-india": {
+      "techniques": [
+        "T1005",
+        "T1041",
+        "T1055",
+        "T1057",
+        "T1059",
+        "T1071",
+        "T1105",
+        "T1204",
+        "T1497",
+        "T1547",
+        "T1566",
+        "T1568"
+      ]
+    },
+    "proofpoint_2021-10-28_ta575-uses-squid-game-lures": {
+      "techniques": [
+        "T1105",
+        "T1204",
+        "T1486",
+        "T1566"
+      ]
+    },
+    "proofpoint_2021-11-30_high-volume-german-phishing-campaign": {
+      "techniques": [
+        "T1056",
+        "T1204",
+        "T1566",
+        "T1583",
+        "T1586",
+        "T1614"
+      ]
+    },
+    "proofpoint_2021-12-07_university-targeted-credential-phishing-campaigns": {
+      "techniques": [
+        "T1056",
+        "T1111",
+        "T1566",
+        "T1583",
+        "T1584",
+        "T1586"
+      ]
+    },
+    "proofpoint_2021-12-09_holiday-feelin-ta575-brings-warm": {
+      "techniques": [
+        "T1059",
+        "T1102",
+        "T1105",
+        "T1204",
+        "T1486",
+        "T1566"
+      ]
+    },
+    "proofpoint_2021-12-13_tinynuke-banking-malware-targets-french": {
+      "techniques": [
+        "T1005",
+        "T1055",
+        "T1059",
+        "T1071",
+        "T1105",
+        "T1189",
+        "T1486",
+        "T1547",
+        "T1566",
+        "T1584"
+      ]
+    },
+    "proofpoint_2022-01-27_oivavoii-active-malicious-hybrid-cloud": {
+      "techniques": [
+        "T1078",
+        "T1528",
+        "T1557",
+        "T1566"
+      ]
+    },
+    "proofpoint_2022-02-03_mfa-psa-oh-my": {
+      "techniques": [
+        "T1005",
+        "T1027",
+        "T1078",
+        "T1098",
+        "T1111",
+        "T1213",
+        "T1539",
+        "T1555",
+        "T1557",
+        "T1566"
+      ]
+    },
+    "quoteintelligence_2021-02-16_dns-over-https-doh": {
+      "techniques": [
+        "T1001",
+        "T1041",
+        "T1557"
+      ]
+    },
+    "quoteintelligence_2021-04-28_us-sanctions-against-russias-cyber": {
+      "techniques": [
+        "T1190",
+        "T1195"
+      ]
+    },
+    "quoteintelligence_2021-05-20_how-the-demise-of-third": {
+      "techniques": [
+        "T1134",
+        "T1189",
+        "T1539",
+        "T1589",
+        "T1606"
+      ]
+    },
+    "quoteintelligence_2021-06-30_daily-operations-of-a-nigerian": {
+      "techniques": [
+        "T1016",
+        "T1027",
+        "T1033",
+        "T1047",
+        "T1048",
+        "T1053",
+        "T1055",
+        "T1056",
+        "T1057",
+        "T1059",
+        "T1071",
+        "T1082",
+        "T1087",
+        "T1105",
+        "T1112",
+        "T1113",
+        "T1115",
+        "T1124",
+        "T1125",
+        "T1140",
+        "T1185",
+        "T1203",
+        "T1204",
+        "T1218",
+        "T1486",
+        "T1497",
+        "T1547",
+        "T1552",
+        "T1555",
+        "T1560",
+        "T1562",
+        "T1564",
+        "T1566",
+        "T1606",
+        "T1608"
+      ]
+    },
+    "zscaler_2021-09-09_cloudfall-targets-researchers-and-scientists": {
+      "techniques": [
+        "T1027",
+        "T1036",
+        "T1059",
+        "T1071",
+        "T1083",
+        "T1137",
+        "T1140",
+        "T1204",
+        "T1221",
+        "T1566",
+        "T1589",
+        "T1631"
+      ]
+    },
+    "zscaler_2021-09-28_squirrelwaffle-new-loader-delivering-cobalt": {
+      "techniques": [
+        "T1001",
+        "T1027",
+        "T1041",
+        "T1055",
+        "T1059",
+        "T1071",
+        "T1105",
+        "T1106",
+        "T1132",
+        "T1137",
+        "T1140",
+        "T1204",
+        "T1218",
+        "T1437",
+        "T1509",
+        "T1566",
+        "T1569",
+        "T1592"
+      ]
+    },
+    "zscaler_2021-10-08_new-trickbot-and-bazarloader-campaigns": {
+      "techniques": [
+        "T1027",
+        "T1036",
+        "T1059",
+        "T1082",
+        "T1105",
+        "T1132",
+        "T1140",
+        "T1203",
+        "T1204",
+        "T1496",
+        "T1497",
+        "T1564",
+        "T1566",
+        "T1574",
+        "T1583"
+      ]
+    },
+    "zscaler_2021-10-15_atomsilo-ransomware-enters-league-double": {
+      "techniques": [
+        "T1027",
+        "T1036",
+        "T1047",
+        "T1059",
+        "T1078",
+        "T1083",
+        "T1190",
+        "T1486",
+        "T1574"
+      ]
+    },
+    "zscaler_2021-10-22_new-multiloginbot-phishing-campaign": {
+      "techniques": [
+        "T1003",
+        "T1005",
+        "T1036",
+        "T1041",
+        "T1049",
+        "T1059",
+        "T1070",
+        "T1074",
+        "T1102",
+        "T1114",
+        "T1140",
+        "T1204",
+        "T1539",
+        "T1547",
+        "T1555",
+        "T1560",
+        "T1566",
+        "T1567",
+        "T1584",
+        "T1592",
+        "T1606"
+      ]
+    },
+    "zscaler_2021-11-05_spike-danabot-malware-activity": {
+      "techniques": [
+        "T1003",
+        "T1008",
+        "T1041",
+        "T1059",
+        "T1115",
+        "T1195",
+        "T1204",
+        "T1486",
+        "T1496",
+        "T1499",
+        "T1539",
+        "T1555",
+        "T1573",
+        "T1586",
+        "T1589",
+        "T1592"
+      ]
+    },
+    "zscaler_2021-11-16_return-emotet-malware": {
+      "techniques": [
+        "T1012",
+        "T1018",
+        "T1036",
+        "T1055",
+        "T1057",
+        "T1071",
+        "T1082",
+        "T1083",
+        "T1218",
+        "T1486",
+        "T1518",
+        "T1547",
+        "T1562",
+        "T1564",
+        "T1566",
+        "T1573"
+      ]
+    }
+  }
+}

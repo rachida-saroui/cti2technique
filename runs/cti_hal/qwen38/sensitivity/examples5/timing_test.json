@@ -1,0 +1,86 @@
+[
+  {
+    "doc": "oilrig__MANDIANT",
+    "sentences": 110,
+    "retrieval_seconds": 0.027,
+    "seconds": 224.571
+  },
+  {
+    "doc": "oilrig__RESEARCH",
+    "sentences": 59,
+    "retrieval_seconds": 0.01,
+    "seconds": 128.839
+  },
+  {
+    "doc": "oilrig__THREATDOWN",
+    "sentences": 82,
+    "retrieval_seconds": 0.012,
+    "seconds": 206.261
+  },
+  {
+    "doc": "oilrig__UNIT42_1",
+    "sentences": 57,
+    "retrieval_seconds": 0.009,
+    "seconds": 123.079
+  },
+  {
+    "doc": "oilrig__UNIT42_2",
+    "sentences": 240,
+    "retrieval_seconds": 0.042,
+    "seconds": 502.041
+  },
+  {
+    "doc": "sandworm__CrashOverride",
+    "sentences": 364,
+    "retrieval_seconds": 0.049,
+    "seconds": 660.117
+  },
+  {
+    "doc": "sandworm__MappingMitreToSandwormAPT",
+    "sentences": 65,
+    "retrieval_seconds": 0.01,
+    "seconds": 118.355
+  },
+  {
+    "doc": "sandworm__NotPetya",
+    "sentences": 63,
+    "retrieval_seconds": 0.01,
+    "seconds": 99.337
+  },
+  {
+    "doc": "sandworm__OlympicDestroyer",
+    "sentences": 78,
+    "retrieval_seconds": 0.012,
+    "seconds": 152.335
+  },
+  {
+    "doc": "sandworm__SixRussianGRUOfficers",
+    "sentences": 50,
+    "retrieval_seconds": 0.008,
+    "seconds": 80.802
+  },
+  {
+    "doc": "sandworm__UkrainianCriticalInfrastructure",
+    "sentences": 79,
+    "retrieval_seconds": 0.012,
+    "seconds": 103.544
+  },
+  {
+    "doc": "wizardspider__CROWD",
+    "sentences": 235,
+    "retrieval_seconds": 0.032,
+    "seconds": 445.942
+  },
+  {
+    "doc": "wizardspider__DIVE",
+    "sentences": 60,
+    "retrieval_seconds": 0.019,
+    "seconds": 94.938
+  },
+  {
+    "doc": "wizardspider__TRENDMICRO",
+    "sentences": 36,
+    "retrieval_seconds": 0.006,
+    "seconds": 117.446
+  }
+]

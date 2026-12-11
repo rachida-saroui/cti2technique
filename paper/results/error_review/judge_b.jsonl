@@ -1,0 +1,100 @@
+{"id":1,"label":"ambiguous","reason":"Code line shows XOR decoding in a malware sample but the sentence is a bare snippet."}
+{"id":2,"label":"ambiguous","reason":"Generic target fingerprinting; network configuration discovery is not specifically stated."}
+{"id":3,"label":"no","reason":"Describes backdoor and downloader use; no fallback channel."}
+{"id":4,"label":"no","reason":"Analyst walkthrough of loader execution, not a user being lured into running a file."}
+{"id":5,"label":"no","reason":"Resetting passwords and seeking AWS keys is credential access, not cloud infrastructure discovery."}
+{"id": 6,"label":"no","reason":"Mass deletion of VMs and storage is destruction/impact, not removal of indicators."}
+{"id":7,"label":"ambiguous","reason":"YARA rule description mentions service hollowing but only as a detection signature."}
+{"id":8,"label":"ambiguous","reason":"Malware collects data from the machine, but automation is only implied."}
+{"id":9,"label":"no","reason":"Netlogon authentications as a possible exploit attempt are not valid account use."}
+{"id":10,"label":"no","reason":"Mouse-check anti-sandboxing is virtualization/sandbox evasion, not impairing defenses."}
+{"id":11,"label":"no","reason":"Malicious file exploiting an Office CVE is client execution, not a public-facing application."}
+{"id":12,"label":"yes","reason":"RunOnce registry key persistence is explicitly listed."}
+{"id":13,"label":"ambiguous","reason":"Dropping the zip into a directory on victim hosts resembles tool transfer but source is unclear."}
+{"id":14,"label":"yes","reason":"Explicitly states compromising existing email and social media accounts."}
+{"id":15,"label":"yes","reason":"Malicious installer makes registry changes."}
+{"id":16,"label":"no","reason":"Macro creates files and directories; no autostart mechanism in this sentence."}
+{"id":17,"label":"yes","reason":"Exploit shellcode calls the WinExec Windows API function."}
+{"id":18,"label":"no","reason":"Trickbot module grabs credentials of VNC/PuTTY/RDP apps; no remote service login."}
+{"id":19,"label":"no","reason":"General statement about botnets running scripts, not a specific adversary action."}
+{"id":20,"label":"ambiguous","reason":"Network reconnaissance with command line tools likely includes remote system discovery but is generic."}
+{"id":21,"label":"ambiguous","reason":"Credential dumping then lateral movement with legitimate accounts implies use but is mainly credential dumping."}
+{"id":22,"label":"no","reason":"Downloader launching processes and rebooting is not service or daemon creation."}
+{"id":23,"label":"no","reason":"Actor was shown an MFA setup prompt; no MFA request generation."}
+{"id":24,"label":"yes","reason":"Command scans installed disks via GetLogicalDriveStringsW and reports them."}
+{"id":25,"label":"yes","reason":"States establishing new email and social media accounts."}
+{"id":26,"label":"no","reason":"Random file names are not masquerading as legitimate files."}
+{"id":27,"label":"no","reason":"Hypothetical cookie hijacking, which is theft rather than forging credentials."}
+{"id":28,"label":"no","reason":"Describes LSASS credential encryption, not the adversary deobfuscating files."}
+{"id":29,"label":"yes","reason":"Backdoor functionality includes shell command execution."}
+{"id":30,"label":"no","reason":"Bare IOC table row listing a C2 address, no protocol described."}
+{"id":31,"label":"no","reason":"Defensive advice with a passing mention of compromised accounts."}
+{"id":32,"label":"no","reason":"Describes BITS download via PowerShell, not injection."}
+{"id":33,"label":"ambiguous","reason":"Socket-based Connect module hints at raw socket C2 but protocol layer is not stated."}
+{"id":34,"label":"no","reason":"Redirect to a malicious HTML page is not a connection proxy."}
+{"id":35,"label":"ambiguous","reason":"Malware obtains system privileges but no exploit of a vulnerability is stated."}
+{"id":36,"label":"yes","reason":"Cobalt Strike stager impersonates a jQuery request to disguise C2 traffic."}
+{"id":37,"label":"yes","reason":"Establishes persistence via User Shell Folders registry key."}
+{"id": 38,"label":"no","reason":"Leak-site hosting of victim data is not staging within the victim network."}
+{"id":39,"label":"ambiguous","reason":"EternalBlue to obtain privileged accounts fits privilege escalation but is more remote service exploitation."}
+{"id":40,"label":"yes","reason":"Command output is compressed into zip archives before exfiltration."}
+{"id":41,"label":"no","reason":"Generic credential theft capability, no local file collection described."}
+{"id":42,"label":"no","reason":"Headline listing malware families, not remote access software use."}
+{"id":43,"label":"no","reason":"IOC table row for a C2 IP, no protocol behavior."}
+{"id":44,"label":"no","reason":"Attackers looking for SPNs is domain account/service ticket discovery, not local service discovery."}
+{"id":45,"label":"no","reason":"General statement about infostealers in ransomware ecosystem."}
+{"id":46,"label":"no","reason":"Brute forcing RDP is external remote services/brute force, not service exploitation."}
+{"id":47,"label":"yes","reason":"Group uses Google Drive for its C2 channel."}
+{"id":48,"label":"ambiguous","reason":"Script sets persistence but mechanism is not stated in this sentence."}
+{"id":49,"label":"no","reason":"Binary drops files when executed, no user action described."}
+{"id":50,"label":"no","reason":"Describes webshell password-based decryption, not encryption of data for impact."}
+{"id":51,"label":"yes","reason":"Lists registry keys set for proxy settings by the malware."}
+{"id":52,"label":"no","reason":"PsExec lateral movement is not a remote access tool C2 session."}
+{"id":53,"label":"no","reason":"Describes loader decryption in netsh.exe memory, not event triggered execution."}
+{"id": 54,"label":"yes","reason":"RATs capture audio from the microphone."}
+{"id":55,"label":"no","reason":"Detection recommendation, not adversary behavior."}
+{"id":56,"label":"ambiguous","reason":"Formgrabbing and webinject in browsers is man-in-the-browser, arguably browser session hijacking."}
+{"id":57,"label":"ambiguous","reason":"Spear phishing attachments imply user opening them but execution is not stated."}
+{"id":58,"label":"ambiguous","reason":"Actions to hamper restoration, but not deleting backups or recovery features."}
+{"id":59,"label":"yes","reason":"XWorm can encrypt files like ransomware."}
+{"id":60,"label":"no","reason":"Actor purchased gift cards and RDP credentials, no remote service use."}
+{"id":61,"label":"no","reason":"Obfuscated PowerShell connects to an IP; protocol not described."}
+{"id":62,"label":"ambiguous","reason":"Fake banking page capturing credentials fits phishing for information but is delivered as a lure link."}
+{"id":63,"label":"ambiguous","reason":"Trickbot linked to bitcoin mining campaigns, loosely stated."}
+{"id":64,"label":"yes","reason":"Encoded PowerShell scripts download additional scripts."}
+{"id":65,"label":"yes","reason":"Malware forces system shutdowns."}
+{"id":66,"label":"no","reason":"Macro sends system info over DNS; it is system discovery and exfil, not local data collection."}
+{"id":67,"label":"ambiguous","reason":"Call center social engineering with PII; impersonation is stated in the next sentence."}
+{"id":68,"label":"no","reason":"Adversaries leveraging grid systems is not blocking other actors."}
+{"id":69,"label":"no","reason":"Describes new Ryuk features, no sniffing."}
+{"id":70,"label":"no","reason":"Encrypted C2 addresses in icon files is a dead-drop resolver, not an encrypted channel."}
+{"id":71,"label":"yes","reason":"Webshell checks free space on storage volume before downloading."}
+{"id":72,"label":"no","reason":"Policy discussion of sanctions, not adversary behavior."}
+{"id":73,"label":"no","reason":"Speculation about future string removal in malware versions, not indicator removal."}
+{"id":74,"label":"yes","reason":"Listed domain groups discovery technique used by the actor."}
+{"id":75,"label":"no","reason":"Base58 encoding of random installation ID is not C2 data encoding."}
+{"id":76,"label":"yes","reason":"PsExec run as SYSTEM to execute a batch file remotely."}
+{"id":77,"label":"no","reason":"Mitigation list."}
+{"id":78,"label":"no","reason":"EternalBlue propagation is remote service exploitation, not client execution."}
+{"id":79,"label":"ambiguous","reason":"Loader handles an encrypted payload; closer to decoding than obfuscation."}
+{"id":80,"label":"no","reason":"Statement about user router security, not adversary behavior."}
+{"id":81,"label":"ambiguous","reason":"Package used to distribute a cryptominer; mining is stated but not execution."}
+{"id":82,"label":"ambiguous","reason":"MFA bypass via service principal sign-ins, only partially alternate authentication material."}
+{"id":83,"label":"no","reason":"Formgrabbing and webinject are not password store access."}
+{"id":84,"label":"no","reason":"Actor claims access to an ESXi server, not a supply chain compromise."}
+{"id":85,"label":"ambiguous","reason":"Batch files transferred as encrypted 7zip fits obfuscation loosely."}
+{"id":86,"label":"no","reason":"Generic potential risks after account takeover."}
+{"id":87,"label":"no","reason":"Ruler description covers address list, rules and code execution, not email collection."}
+{"id":88,"label":"ambiguous","reason":"Port rotation is inferred speculatively."}
+{"id":89,"label":"yes","reason":"Macros send victim-identifying information via DNS C2 requests."}
+{"id":90,"label":"no","reason":"Only states permissions held; reading email is described later."}
+{"id":91,"label":"ambiguous","reason":"Service principal registration resembles account creation but purpose unclear."}
+{"id":92,"label":"yes","reason":"Hiding C2 in seemingly legitimate web traffic and random identifiers."}
+{"id":93,"label":"no","reason":"Describes zip download attempt; no user execution stated."}
+{"id":94,"label":"no","reason":"Compromised site hosting a web shell, not exploitation of an application."}
+{"id":95,"label":"no","reason":"Describes a legitimate library, not victim information gathering."}
+{"id":96,"label":"no","reason":"Sandals uses PsExec for remote execution, not a remote access tool channel."}
+{"id":97,"label":"no","reason":"Compromised accounts and new apps, not establishing accounts."}
+{"id":98,"label":"yes","reason":"Icon pretending to be an attachment masquerades as a legitimate file."}
+{"id":99,"label":"yes","reason":"Ryuk enumerates files and folders on remote hosts."}
+{"id":100,"label":"yes","reason":"Fantasy adjusts token privileges via AdjustTokenPrivileges."}

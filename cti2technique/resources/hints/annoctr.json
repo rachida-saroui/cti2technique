@@ -1,0 +1,443 @@
+[
+ {
+  "pair": [
+   "T1204",
+   "T1566"
+  ],
+  "hint": "T1204 (User Execution) vs T1566 (Phishing): T1566 describes the delivery mechanism (e.g., sending a malicious email or message), while T1204 describes the subsequent user action (e.g., opening the attachment or clicking the link) that results in code execution. Key rule: If the sentence explicitly mentions the transmission or receipt of a message (e.g., \"sent an email,\" \"phishing message,\" \"spam campaign\"), use T1566; if it focuses on the user's interaction with a file or link (e.g., \"opened the document,\" \"clicked the link,\" \"enabled macros\"), use T1204."
+ },
+ {
+  "pair": [
+   "T1566",
+   "T1672"
+  ],
+  "hint": "T1566 (Phishing) vs T1672 (Email Spoofing): Phishing is the broader social engineering campaign to deliver malicious content, while Email Spoofing is the specific technical act of falsifying sender identity headers to make that content appear legitimate. Key rule: If the sentence explicitly mentions modifying or forging email headers (such as the FROM field) or bypassing authentication protocols like SPF, DKIM, or DMARC, classify it as T1672; if it focuses on the delivery of malicious links, attachments, or social engineering lures without detailing header manipulation, classify it as T1566."
+ },
+ {
+  "pair": [
+   "T1027",
+   "T1059"
+  ],
+  "hint": "T1027 (Obfuscated Files or Information) vs T1059 (Command and Scripting Interpreter): T1027 focuses on the state of the file's contents (e.g., encrypted, encoded, or compressed) to evade analysis, while T1059 focuses on the use of a system interpreter (e.g., PowerShell, cmd, or Python) to execute commands. Key rule: If the sentence explicitly mentions a file being encrypted, encoded, compressed, or archived, or describes the act of deobfuscating a payload, use T1027; if it describes the execution of commands or scripts via a specific interpreter or shell, use T1059."
+ },
+ {
+  "pair": [
+   "T1059",
+   "T1204"
+  ],
+  "hint": "T1059 (Command and Scripting Interpreter) vs T1204 (User Execution): T1059 focuses on the interpreter or shell used to run code, while T1204 focuses on the user's action (like opening a file or clicking a link) that triggers execution. Key rule: If the sentence explicitly names a command-line interface, shell, or scripting language (e.g., PowerShell, Bash, Python, or cmd.exe) as the execution mechanism, use T1059; if it describes a user opening a document, clicking a link, or enabling a feature to start the process, use T1204."
+ },
+ {
+  "pair": [
+   "T1189",
+   "T1566"
+  ],
+  "hint": "T1189 (Drive-by Compromise) vs T1566 (Phishing): Drive-by compromise involves a user visiting a website that delivers exploit code, while phishing involves receiving a message with a malicious link or attachment. Key rule: If the sentence describes a user visiting a website or web page that drops malware, use T1189; if it describes receiving an email, message, or social media post with a link or attachment, use T1566."
+ },
+ {
+  "pair": [
+   "T1027",
+   "T1140"
+  ],
+  "hint": "T1027 (Obfuscated Files or Information) vs T1140 (Deobfuscate/Decode Files or Information): T1027 describes the state of data being hidden or encoded, while T1140 describes the active process of revealing or converting that data into a usable form. Key rule: If the sentence describes a file or payload being encrypted, compressed, or encoded to evade detection, use T1027; if it describes a tool, script, or user action performing a decryption, decoding, or reassembly operation to make the data executable or readable, use T1140."
+ },
+ {
+  "pair": [
+   "T1036",
+   "T1566"
+  ],
+  "hint": "T1036 (Masquerading) vs T1566 (Phishing): Masquerading focuses on manipulating the name, location, or metadata of an artifact to appear legitimate, while Phishing focuses on the electronic delivery of a social engineering message to a victim. Key rule: If the sentence describes a file, process, or service being renamed, spoofed, or placed in a trusted location to evade detection, use T1036; if it describes sending an email, message, or link to a user to trick them into interacting with it, use T1566."
+ },
+ {
+  "pair": [
+   "T1027",
+   "T1132"
+  ],
+  "hint": "T1027 (Obfuscated Files or Information) vs T1132 (Data Encoding): T1027 focuses on making files or payloads difficult to analyze on the system, while T1132 focuses on encoding data to make command and control traffic harder to detect. Key rule: If the sentence describes encoding or obfuscating a file, payload, or executable to evade analysis or detection on the system, use T1027; if it describes encoding data specifically for command and control traffic or network transmission, use T1132."
+ },
+ {
+  "pair": [
+   "T1041",
+   "T1048"
+  ],
+  "hint": "T1041 (Exfiltration Over C2 Channel) vs T1048 (Exfiltration Over Alternative Protocol): T1041 uses the same protocol as the existing C2 channel, while T1048 uses a different protocol or an alternate network location. Key rule: If the sentence explicitly names a protocol (e.g., FTP, SMTP, HTTP/S, DNS, SMB) or an alternate destination that is distinct from the C2 channel, use T1048; if it only mentions exfiltration over the existing C2 channel without specifying a different protocol, use T1041."
+ },
+ {
+  "pair": [
+   "T1041",
+   "T1082"
+  ],
+  "hint": "T1041 (Exfiltration Over C2 Channel) vs T1082 (System Information Discovery): T1041 involves moving stolen data out over a C2 channel, while T1082 involves gathering local system details like OS version or hardware. Key rule: If the sentence describes collecting or querying local system attributes (e.g., OS version, patches, architecture, or using tools like systeminfo), use T1082; if it describes transmitting or encoding data over a C2 channel, use T1041."
+ },
+ {
+  "pair": [
+   "T1055",
+   "T1620"
+  ],
+  "hint": "T1055 (Process Injection) vs T1620 (Reflective Code Loading): T1055 involves executing code in the address space of a separate, live process, while T1620 involves loading and executing code directly within the memory of the process's own address space. Key rule: If the sentence explicitly states that code is being injected into a separate or different process, use T1055; if it states that code is being loaded into the process's own memory or its own address space, use T1620."
+ },
+ {
+  "pair": [
+   "T1059",
+   "T1137"
+  ],
+  "hint": "T1059 (Command and Scripting Interpreter) vs T1137 (Office Application Startup): T1059 focuses on the execution of commands or scripts via interpreters, while T1137 focuses on persistence mechanisms that trigger automatically when an Office application starts. Key rule: If the sentence describes a file being placed in a specific Office startup directory (e.g., %APPDATA%\\Microsoft\\Word\\STARTUP) or an add-in being loaded at application startup, use T1137; if it describes the execution of a command, script, or binary via a shell or interpreter, use T1059."
+ },
+ {
+  "pair": [
+   "T1105",
+   "T1608"
+  ],
+  "hint": "T1105 (Ingress Tool Transfer) vs T1608 (Stage Capabilities): T1105 describes the active transfer of tools into a compromised victim environment, while T1608 describes the pre-positioning of capabilities on adversary-controlled infrastructure. Key rule: If the sentence describes a tool being downloaded, copied, or moved into a victim system or network, use T1105; if it describes a tool being hosted, uploaded, or set up on external infrastructure like a CDN, GitHub, or PaaS for later use, use T1608."
+ },
+ {
+  "pair": [
+   "T1105",
+   "T1620"
+  ],
+  "hint": "T1105 (Ingress Tool Transfer) vs T1620 (Reflective Code Loading): T1105 describes the network transfer of files or tools into a compromised environment, while T1620 describes the execution of code directly from memory without creating a file-backed process or thread. Key rule: If the sentence explicitly mentions downloading, copying, or transferring a file from an external system or network location (e.g., using curl, wget, or Invoke-WebRequest), apply T1105; if it describes loading or executing code directly into a process's memory (e.g., using Assembly.Load or reflective injection) without a file path on disk, apply T1620."
+ },
+ {
+  "pair": [
+   "T1005",
+   "T1217"
+  ],
+  "hint": "T1005 (Data from Local System) vs T1217 (Browser Information Discovery): T1217 is a specific subset of T1005 that focuses exclusively on data stored by web browsers, whereas T1005 covers a broader range of local data sources. Key rule: If the sentence explicitly mentions browser-specific artifacts (e.g., bookmarks, browsing history, cookies, autofill, or specific browser names like Chrome/Firefox) or browser storage paths, use T1217; if it mentions other local sources like general file systems, configuration files, or non-browser applications, use T1005."
+ },
+ {
+  "pair": [
+   "T1027",
+   "T1105"
+  ],
+  "hint": "T1027 (Obfuscated Files or Information) vs T1105 (Ingress Tool Transfer): T1027 focuses on the state of the file (hidden/encoded) while T1105 focuses on the action of moving it from an external source. Key rule: If the sentence describes a file being encrypted, encoded, or compressed to evade analysis, use T1027; if it describes a file being downloaded, copied, or transferred from an external system into the environment, use T1105."
+ },
+ {
+  "pair": [
+   "T1041",
+   "T1059"
+  ],
+  "hint": "T1041 (Exfiltration Over C2 Channel) vs T1059 (Command and Scripting Interpreter): T1041 describes the movement of stolen data out of a network via an established C2 channel, while T1059 describes the execution of commands or scripts using system interpreters. Key rule: If the sentence explicitly mentions data being sent, exfiltrated, or stolen over a C2 channel, use T1041; if it mentions executing commands, scripts, or binaries via interpreters like PowerShell, Python, or Shell, use T1059."
+ },
+ {
+  "pair": [
+   "T1041",
+   "T1071"
+  ],
+  "hint": "T1041 (Exfiltration Over C2 Channel) vs T1071 (Application Layer Protocol): T1041 focuses on the outbound movement of stolen data, while T1071 focuses on the specific application-layer protocol used for the C2 communication itself. Key rule: If the sentence explicitly mentions exfiltrating, stealing, or sending data out of the environment, use T1041; if it only names a specific protocol (e.g., HTTP, DNS, SMB, SSH) used for C2 or command execution without mentioning data exfiltration, use T1071."
+ },
+ {
+  "pair": [
+   "T1048",
+   "T1071"
+  ],
+  "hint": "T1048 (Exfiltration Over Alternative Protocol) vs T1071 (Application Layer Protocol): T1048 focuses on the outbound movement of stolen data to an external destination, while T1071 focuses on the bidirectional command and control channel used to issue instructions and receive results. Key rule: If the sentence describes sending, uploading, or transferring data out of the environment (e.g., 'exfiltrate', 'upload', 'send to'), use T1048; if it describes receiving commands, maintaining a connection, or communicating with a C2 server (e.g., 'C&C', 'command', 'communicate'), use T1071."
+ },
+ {
+  "pair": [
+   "T1056",
+   "T1059"
+  ],
+  "hint": "T1056 (Input Capture) vs T1059 (Command and Scripting Interpreter): T1056 focuses on mechanisms that steal user input or credentials, while T1059 focuses on the execution of commands or scripts via system interpreters. Key rule: If the sentence describes a fake login page, credential harvesting, or input interception, use T1056; if it describes the execution of a shell, script, or binary (e.g., PowerShell, Python, or a macro), use T1059."
+ },
+ {
+  "pair": [
+   "T1071",
+   "T1568"
+  ],
+  "hint": "T1071 (Application Layer Protocol) vs T1568 (Dynamic Resolution): T1071 describes the specific application-layer protocol used to transport C2 traffic, while T1568 describes the algorithmic method used to dynamically determine the destination address or domain. Key rule: If the sentence names a specific protocol (e.g., HTTP, DNS, SMB, SSH, RDP, or SMTP) used for communication, use T1071; if it mentions a generation algorithm, dynamic calculation, or a method for changing the domain/IP/port, use T1568."
+ },
+ {
+  "pair": [
+   "T1105",
+   "T1219"
+  ],
+  "hint": "T1105 (Ingress Tool Transfer) vs T1219 (Remote Access Tools): T1105 focuses on the act of downloading or moving a file into the environment, while T1219 focuses on using a tool to establish an interactive remote session. Key rule: If the sentence describes a file being downloaded, copied, or transferred (e.g., using curl, wget, or IEX), use T1105; if it describes a user or adversary establishing an interactive session, remote control, or a C2 channel via a remote access tool, use T1219."
+ },
+ {
+  "pair": [
+   "T1217",
+   "T1555"
+  ],
+  "hint": "T1217 (Browser Information Discovery) vs T1555 (Credentials from Password Stores): T1217 focuses on enumerating browser-specific data like history, bookmarks, and cached logins, while T1555 targets dedicated password storage mechanisms like password managers or OS credential stores. Key rule: If the sentence explicitly mentions browser artifacts (e.g., history, cookies, autofill, or specific browser names like Chrome/Firefox) as the primary data source, use T1217; if it mentions password managers, vaults, or generic credential stores without specific browser context, use T1555."
+ },
+ {
+  "pair": [
+   "T1486",
+   "T1650"
+  ],
+  "hint": "T1486 (Data Encrypted for Impact) vs T1650 (Acquire Access): T1486 describes the active destruction of data availability through encryption, while T1650 describes the passive or transactional act of obtaining existing access to a system. Key rule: If the sentence explicitly mentions encrypting files, withholding decryption keys, or ransomware impact, use T1486; if it mentions purchasing, acquiring, or leveraging existing access, backdoors, or initial access brokers, use T1650."
+ },
+ {
+  "pair": [
+   "T1486",
+   "T1657"
+  ],
+  "hint": "T1486 (Data Encrypted for Impact) vs T1657 (Financial Theft): T1486 focuses on the technical act of rendering data inaccessible by encrypting files, while T1657 focuses on the ultimate objective of acquiring monetary resources through extortion or direct theft. Key rule: If the sentence explicitly describes the encryption of files, drives, or data to interrupt availability, use T1486; if it describes the movement, siphoning, or unauthorized transfer of funds or the financial gain from an extortion campaign, use T1657."
+ },
+ {
+  "pair": [
+   "T1498",
+   "T1499"
+  ],
+  "hint": "T1498 (Network Denial of Service) vs T1499 (Endpoint Denial of Service): T1498 focuses on saturating network bandwidth or connections, while T1499 targets the exhaustion of system resources or persistent crashes on the host. Key rule: If the sentence explicitly mentions bandwidth, Gbps, network connections, or network devices, use T1498; if it mentions system resources, application stack, or a crash condition without network saturation, use T1499."
+ },
+ {
+  "pair": [
+   "T1560",
+   "T1566"
+  ],
+  "hint": "T1560 (Archive Collected Data) vs T1566 (Phishing): T1560 describes the post-compromise action of compressing or encrypting data for exfiltration, while T1566 describes the initial access method of sending malicious messages to victims. Key rule: If the sentence mentions compressing, archiving, or encrypting data to prepare it for exfiltration, use T1560; if it mentions sending emails, messages, or links to trick a user into executing code or revealing credentials, use T1566."
+ },
+ {
+  "pair": [
+   "T1001",
+   "T1027"
+  ],
+  "hint": "T1001 (Data Obfuscation) vs T1027 (Obfuscated Files or Information): T1001 targets the concealment of C2 traffic within network protocols, while T1027 targets the concealment of file or payload contents on the system or in transit. Key rule: If the sentence describes hiding commands or data within network traffic (e.g., steganography, junk data, or protocol impersonation), use T1001; if it describes encrypting, encoding, or compressing a file, script, or payload to evade analysis, use T1027."
+ },
+ {
+  "pair": [
+   "T1003",
+   "T1041"
+  ],
+  "hint": "T1003 (OS Credential Dumping) vs T1041 (Exfiltration Over C2 Channel): T1003 focuses on extracting credential material from the local system, while T1041 focuses on transmitting stolen data over an existing C2 channel. Key rule: If the sentence describes extracting hashes, passwords, or tokens from OS caches, memory, or local structures, use T1003; if it describes encoding or sending data over a C2 channel, use T1041."
+ },
+ {
+  "pair": [
+   "T1003",
+   "T1486"
+  ],
+  "hint": "T1003 (OS Credential Dumping) vs T1486 (Data Encrypted for Impact): T1003 focuses on extracting login material (hashes/passwords) from system caches or memory, while T1486 focuses on rendering user files inaccessible by encrypting them to disrupt availability. Key rule: If the sentence describes obtaining or dumping credentials, hashes, or passwords from memory or OS structures, use T1003; if it describes encrypting, renaming, or locking user files (like documents or images) to withhold access or demand a ransom, use T1486."
+ },
+ {
+  "pair": [
+   "T1005",
+   "T1012"
+  ],
+  "hint": "T1005 (Data from Local System) vs T1012 (Query Registry): T1005 focuses on collecting data from file systems, local databases, or process memory, while T1012 specifically targets the Windows Registry for system and software configuration. Key rule: If the sentence explicitly mentions the Windows Registry, the Reg utility, or registry keys, use T1012; if it mentions files, folders, local databases, or process memory, use T1005."
+ },
+ {
+  "pair": [
+   "T1005",
+   "T1083"
+  ],
+  "hint": "T1005 (Data from Local System) vs T1083 (File and Directory Discovery): T1005 focuses on extracting the actual content of sensitive data from local sources, while T1083 focuses on enumerating the file system structure to locate where files are stored. Key rule: If the sentence describes reading, collecting, or stealing the contents of specific files or data (e.g., 'collecting data from clients'), use T1005; if it describes listing, searching, or enumerating directories and file names (e.g., 'enumerate through system drives'), use T1083."
+ },
+ {
+  "pair": [
+   "T1036",
+   "T1204"
+  ],
+  "hint": "T1036 (Masquerading) vs T1204 (User Execution): Masquerading focuses on manipulating an artifact's name, location, or metadata to appear benign, while User Execution focuses on the user's action of opening or running a file to trigger code. Key rule: If the sentence explicitly describes a user action like opening, clicking, or running a file (e.g., 'opening a malicious document'), use T1204; if it describes the file's deceptive naming, location, or metadata (e.g., 'masquerading as cracked software'), use T1036."
+ },
+ {
+  "pair": [
+   "T1037",
+   "T1547"
+  ],
+  "hint": "T1037 (Boot or Logon Initialization Scripts) vs T1547 (Boot or Logon Autostart Execution): T1037 is for scripts (e.g., .bat, .ps1, .vbs) executed during boot/logon initialization, while T1547 is for programs or executables configured to run automatically via autostart mechanisms. Key rule: If the sentence explicitly mentions a script file type or 'initialization script', use T1037; if it mentions a program, executable, or a specific autostart mechanism like a Run key, use T1547."
+ },
+ {
+  "pair": [
+   "T1041",
+   "T1056"
+  ],
+  "hint": "T1041 (Exfiltration Over C2 Channel) vs T1056 (Input Capture): T1041 describes the transmission of stolen data over an existing command and control channel, while T1056 describes the initial interception or harvesting of user input such as credentials. Key rule: If the sentence explicitly mentions sending, transmitting, or exfiltrating data over a C2 channel, network, or protocol, use T1041; if it mentions capturing, hooking, or deceiving users into entering credentials or input, use T1056."
+ },
+ {
+  "pair": [
+   "T1041",
+   "T1132"
+  ],
+  "hint": "T1041 (Exfiltration Over C2 Channel) vs T1132 (Data Encoding): T1041 describes the movement of stolen data out of the environment via a C2 channel, while T1132 describes the transformation of data into a standard encoding format to obscure its content. Key rule: If the sentence explicitly mentions exfiltrating, stealing, or sending data out of the system or network, use T1041; if it only describes encoding, base64, or compression without mentioning data leaving the environment, use T1132."
+ },
+ {
+  "pair": [
+   "T1041",
+   "T1555"
+  ],
+  "hint": "T1041 (Exfiltration Over C2 Channel) vs T1555 (Credentials from Password Stores): T1041 describes the transmission of stolen data over a C2 channel, while T1555 describes the initial collection of credentials from local password stores. Key rule: If the sentence explicitly mentions exfiltrating, sending, or transmitting data over a C2 channel, use T1041; if it mentions searching for, accessing, or stealing credentials from password stores, managers, or vaults, use T1555."
+ },
+ {
+  "pair": [
+   "T1041",
+   "T1567"
+  ],
+  "hint": "T1041 (Exfiltration Over C2 Channel) vs T1567 (Exfiltration Over Web Service): T1041 involves exfiltrating data over the malware's own command and control channel, while T1567 uses a legitimate external web service (like a webhook or cloud storage) as the exfiltration path. Key rule: If the sentence mentions a webhook, cloud storage, or a specific third-party web service (e.g., Dropbox, GitHub, Slack) as the destination, use T1567; if it mentions a C2 channel, RAT, or the malware's own communication protocol, use T1041."
+ },
+ {
+  "pair": [
+   "T1056",
+   "T1598"
+  ],
+  "hint": "T1056 (Input Capture) vs T1598 (Phishing for Information): T1056 focuses on the technical mechanism of intercepting or capturing user input (e.g., via hooks or fake portals), while T1598 focuses on the social engineering delivery of a message to elicit that information. Key rule: If the sentence describes a technical interception method or a fake interface that captures keystrokes or API calls, use T1056; if it describes the act of sending a deceptive message (email, SMS, etc.) to trick a user into voluntarily providing data, use T1598."
+ },
+ {
+  "pair": [
+   "T1056",
+   "T1606"
+  ],
+  "hint": "T1056 (Input Capture) vs T1606 (Forge Web Credentials): T1056 involves intercepting or deceiving users into entering credentials, while T1606 involves creating new, forged credential materials like session cookies or tokens. Key rule: If the sentence describes a mechanism to capture, hook, or trick a user into providing input (e.g., fake login pages, keyloggers, API hooking), use T1056; if it describes the generation or creation of new, forged web credentials or tokens (e.g., forging session cookies, creating new tokens), use T1606."
+ },
+ {
+  "pair": [
+   "T1059",
+   "T1071"
+  ],
+  "hint": "T1059 (Command and Scripting Interpreter) vs T1071 (Application Layer Protocol): T1059 focuses on the local execution of code via interpreters like PowerShell or Python, while T1071 focuses on the network transmission of data using protocols like HTTP or DNS. Key rule: If the sentence describes a local action of running a script or command (e.g., 'executed via PowerShell'), use T1059; if it describes the transport of C2 traffic or data over a network protocol (e.g., 'communicates over HTTP'), use T1071."
+ },
+ {
+  "pair": [
+   "T1059",
+   "T1105"
+  ],
+  "hint": "T1059 (Command and Scripting Interpreter) vs T1105 (Ingress Tool Transfer): T1059 focuses on the execution of commands or scripts, while T1105 focuses on the transfer or download of files or tools into the environment. Key rule: If the sentence describes a command or script being executed to perform an action, use T1059; if it describes a file or tool being downloaded, copied, or transferred from an external source, use T1105."
+ },
+ {
+  "pair": [
+   "T1059",
+   "T1140"
+  ],
+  "hint": "T1059 (Command and Scripting Interpreter) vs T1140 (Deobfuscate/Decode Files or Information): T1059 focuses on the execution of commands or scripts, while T1140 focuses on the transformation of hidden data into a usable state. Key rule: If the sentence describes a command or script being used to perform an action or execute code, use T1059; if it describes a command or script being used to decode, decrypt, or reassemble data into a binary or readable format, use T1140."
+ },
+ {
+  "pair": [
+   "T1070",
+   "T1562"
+  ],
+  "hint": "T1070 (Indicator Removal) vs T1562 (Impair Defenses): T1070 focuses on deleting or modifying artifacts (like logs, history, or files) to hide evidence, while T1562 targets the active disabling or impairment of defensive software and system processes. Key rule: If the sentence describes deleting or clearing data, logs, or files to remove traces, use T1070; if it describes stopping, disabling, or modifying security tools, services, or system operations to prevent detection, use T1562."
+ },
+ {
+  "pair": [
+   "T1071",
+   "T1102"
+  ],
+  "hint": "T1071 (Application Layer Protocol) vs T1102 (Web Service): T1071 focuses on the specific application-layer protocol (e.g., HTTP, DNS, SMB) used to embed C2 traffic, while T1102 focuses on the use of a specific, well-known third-party web service or platform (e.g., Discord, Google, Twitter) as the C2 infrastructure. Key rule: If the sentence names a specific commercial web service, cloud provider, or social media platform (e.g., Discord, Slack, AWS, Twitter) as the C2 channel, use T1102; if it names a generic protocol (e.g., HTTP, HTTPS, DNS, SMB, SMTP) without specifying a particular third-party service, use T1071."
+ },
+ {
+  "pair": [
+   "T1071",
+   "T1571"
+  ],
+  "hint": "T1071 (Application Layer Protocol) vs T1571 (Non-Standard Port): T1071 focuses on the application-layer protocol used for C2, while T1571 focuses on a non-standard port for that protocol. Key rule: If the sentence explicitly names a non-standard port (e.g., TCP/2082, port 8088) for a standard protocol, use T1571; if it only names the protocol (e.g., HTTP, SOAP, DNS) without a non-standard port, use T1071."
+ },
+ {
+  "pair": [
+   "T1071",
+   "T1573"
+  ],
+  "hint": "T1071 (Application Layer Protocol) vs T1573 (Encrypted Channel): T1071 focuses on the specific application-layer protocol used for transport (e.g., HTTP, DNS, SMB), while T1573 focuses on the use of an encryption algorithm to conceal the traffic content. Key rule: If the sentence explicitly names a standard application protocol (like HTTP, HTTPS, DNS, or SMTP) as the communication method, use T1071; if it explicitly mentions an encryption algorithm, key exchange, or encrypted payload without specifying a standard protocol, use T1573."
+ },
+ {
+  "pair": [
+   "T1102",
+   "T1566"
+  ],
+  "hint": "T1102 (Web Service) vs T1566 (Phishing): T1102 describes using a legitimate web service as a channel for C2 or data exfiltration, while T1566 describes using electronic messages to trick a user into executing malicious code. Key rule: If the sentence describes a service being used to host files, relay commands, or maintain a connection, choose T1102; if it describes a message (email, social media post) sent to a user to induce a click or download, choose T1566."
+ },
+ {
+  "pair": [
+   "T1105",
+   "T1486"
+  ],
+  "hint": "T1105 (Ingress Tool Transfer) vs T1486 (Data Encrypted for Impact): T1105 describes the movement of malicious files or tools into a system, while T1486 describes the act of encrypting existing data to disrupt availability. Key rule: If the sentence explicitly mentions downloading, copying, or transferring a file/tool (e.g., using curl, wget, or IEX), it is T1105; if it mentions encrypting, renaming, or locking files to demand a ransom, it is T1486."
+ },
+ {
+  "pair": [
+   "T1105",
+   "T1566"
+  ],
+  "hint": "T1105 (Ingress Tool Transfer) vs T1566 (Phishing): T1566 is the initial social engineering delivery mechanism (e.g., email or message), while T1105 is the subsequent technical act of downloading or copying a file from an external source into the environment. Key rule: If the sentence describes a user receiving a message, email, or link, classify as T1566; if it explicitly names a download utility (e.g., curl, wget, certutil, IEX) or a file transfer protocol (e.g., FTP, SCP) moving a file into the system, classify as T1105."
+ },
+ {
+  "pair": [
+   "T1112",
+   "T1547"
+  ],
+  "hint": "T1112 (Modify Registry) vs T1547 (Boot or Logon Autostart Execution): T1112 is the general action of changing registry values, while T1547 is the specific persistence outcome of configuring a program to run automatically at boot or logon. Key rule: If the sentence explicitly mentions a program executing automatically at boot or logon (e.g., \"Run key\", \"startup\", \"autostart\"), use T1547; if it only describes modifying a registry value without specifying automatic execution, use T1112."
+ },
+ {
+  "pair": [
+   "T1114",
+   "T1566"
+  ],
+  "hint": "T1114 (Email Collection) vs T1566 (Phishing): T1114 focuses on the adversary's act of gathering or exfiltrating existing email data, whereas T1566 involves the delivery of deceptive messages to trick a user into taking an action. Key rule: If the sentence describes a tool or action that reads, steals, or forwards email content from a mailbox or server (e.g., 'email password stealer'), use T1114; if it describes sending a deceptive message with a malicious link or attachment to a recipient, use T1566."
+ },
+ {
+  "pair": [
+   "T1140",
+   "T1620"
+  ],
+  "hint": "T1140 (Deobfuscate/Decode Files or Information) vs T1620 (Reflective Code Loading): T1140 focuses on the transformation of hidden data into a usable state, while T1620 focuses on the execution of code directly from memory without a file-backed process. Key rule: If the sentence describes a mechanism to reveal or reassemble a payload (e.g., decrypting, decoding, or reassembling fragments), use T1140; if it describes the act of executing code directly within a process's memory (e.g., reflective loading, in-memory execution, or Assembly.Load), use T1620."
+ },
+ {
+  "pair": [
+   "T1190",
+   "T1210"
+  ],
+  "hint": "T1190 (Exploit Public-Facing Application) vs T1210 (Exploitation of Remote Services): T1190 targets Internet-facing systems for initial access, while T1210 targets internal systems for lateral movement or post-compromise access. Key rule: If the sentence mentions an 'Internet-facing' or 'public' target, 'initial access', or external products like web servers, use T1190; if it mentions 'internal' systems, 'lateral movement', or 'post-compromise' exploitation, use T1210."
+ },
+ {
+  "pair": [
+   "T1497",
+   "T1622"
+  ],
+  "hint": "T1497 (Virtualization/Sandbox Evasion) vs T1622 (Debugger Evasion): T1497 targets broad virtualized or automated analysis environments, while T1622 specifically targets interactive debugging sessions. Key rule: If the sentence explicitly mentions 'debugger', 'debugging', or specific APIs like IsDebuggerPresent, use T1622; if it mentions 'sandbox', 'virtual machine', 'VME', or 'analysis environment', use T1497."
+ },
+ {
+  "pair": [
+   "T1534",
+   "T1566"
+  ],
+  "hint": "T1534 (Internal Spearphishing) vs T1566 (Phishing): T1534 involves an adversary who already has access to a legitimate internal account to target other users within the same organization, whereas T1566 is the broader initial access technique of sending phishing messages to victims. Key rule: If the sentence explicitly states the message originates from a compromised internal account or leverages an existing internal foothold to target colleagues, use T1534; if it describes a general or external phishing attempt to gain initial access, use T1566."
+ },
+ {
+  "pair": [
+   "T1539",
+   "T1606"
+  ],
+  "hint": "T1539 (Steal Web Session Cookie) vs T1606 (Forge Web Credentials): T1539 involves acquiring existing, valid session cookies from a victim's environment, whereas T1606 involves creating new, forged credential materials from scratch. Key rule: If the sentence describes extracting, dumping, or intercepting cookies from a browser, disk, or memory, use T1539; if it describes generating, creating, or forging new tokens or credentials using secret values, use T1606."
+ },
+ {
+  "pair": [
+   "T1543",
+   "T1569"
+  ],
+  "hint": "T1543 (Create or Modify System Process) vs T1569 (System Services): T1543 focuses on the persistence mechanism of creating or modifying a service to ensure repeated execution, while T1569 focuses on the execution mechanism of abusing a service to run commands or programs. Key rule: If the sentence describes the creation, modification, or installation of a service/daemon/agent to establish persistence, use T1543; if it describes using an existing service to execute a command or program (even if that service is persistent), use T1569."
+ },
+ {
+  "pair": [
+   "T1555",
+   "T1606"
+  ],
+  "hint": "T1555 (Credentials from Password Stores) vs T1606 (Forge Web Credentials): T1555 involves extracting existing credentials from local storage, while T1606 involves creating new, forged web credentials like session cookies or tokens. Key rule: If the sentence mentions reading, dumping, or stealing from a local browser, password manager, or vault, use T1555; if it mentions generating, forging, or creating new web session cookies or tokens, use T1606."
+ },
+ {
+  "pair": [
+   "T1566",
+   "T1585"
+  ],
+  "hint": "T1566 (Phishing) vs T1585 (Establish Accounts): T1566 describes the active delivery of a deceptive message to a victim, while T1585 describes the preparatory creation or cultivation of an account or persona used to support that operation. Key rule: If the sentence describes sending a message, email, or link to a target, use T1566; if it describes creating, registering, or building a profile, persona, or account on a service, use T1585."
+ },
+ {
+  "pair": [
+   "T1566",
+   "T1598"
+  ],
+  "hint": "T1566 (Phishing) vs T1598 (Phishing for Information): T1566 focuses on delivering malicious code or payloads, while T1598 focuses on eliciting sensitive data or credentials. Key rule: If the sentence mentions a malicious attachment, link, or code execution, use T1566; if it mentions harvesting credentials, sensitive information, or data exfiltration, use T1598."
+ },
+ {
+  "pair": [
+   "T1566",
+   "T1606"
+  ],
+  "hint": "T1566 (Phishing) vs T1606 (Forge Web Credentials): T1566 involves delivering malicious content via electronic messages to trick users, while T1606 involves the active generation of new, forged authentication materials like session cookies or tokens. Key rule: If the sentence describes sending an email, message, or link to a victim to initiate an action, use T1566; if it describes creating, generating, or forging a new credential, token, or cookie to bypass authentication, use T1606."
+ },
+ {
+  "pair": [
+   "T1566",
+   "T1656"
+  ],
+  "hint": "T1566 (Phishing) vs T1656 (Impersonation): T1566 focuses on the delivery of malicious content (like links or attachments) to execute code, while T1656 focuses on the deceptive identity used to persuade a victim to perform an action. Key rule: If the sentence explicitly mentions a malicious attachment, link, or payload intended to execute code, use T1566; if it describes a trusted identity (like an executive or vendor) being used to trick a victim into sending money or data without a specific malicious payload, use T1656."
+ }
+]

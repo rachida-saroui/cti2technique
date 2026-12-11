@@ -1,0 +1,188 @@
+[
+  {
+    "doc": "3CXDesktopApp Backdoored in a Suspected Lazarus Campaign\u00a0\u00a0",
+    "sentences": 76,
+    "retrieval_seconds": 0.767,
+    "seconds": 217.227
+  },
+  {
+    "doc": "AA21200A Tactics Techniques and Procedures of Indicted APT40 Actors Associated with Chinas MSS Hainan State Security Department",
+    "sentences": 79,
+    "retrieval_seconds": 0.609,
+    "seconds": 250.877
+  },
+  {
+    "doc": "AA22320A Iranian GovernmentSponsored APT Actors Compromise Federal Network Deploy Crypto Miner Credential Harvester",
+    "sentences": 175,
+    "retrieval_seconds": 0.397,
+    "seconds": 339.91
+  },
+  {
+    "doc": "Bypassing Intel CET with Counterfeit Objects  OffSec",
+    "sentences": 128,
+    "retrieval_seconds": 0.761,
+    "seconds": 315.111
+  },
+  {
+    "doc": "Deja Vu All Over Again Tax Scammers at Large",
+    "sentences": 93,
+    "retrieval_seconds": 0.488,
+    "seconds": 184.86
+  },
+  {
+    "doc": "Detecting Credential Stealing Attacks Through Active InNetwork Defense",
+    "sentences": 200,
+    "retrieval_seconds": 0.499,
+    "seconds": 442.376
+  },
+  {
+    "doc": "Early Bird Catches the Wormhole Observations from the StellarParticle Campaign",
+    "sentences": 220,
+    "retrieval_seconds": 0.755,
+    "seconds": 727.619
+  },
+  {
+    "doc": "Earth Zhulong Familiar Patterns Target Southeast Asian Firms",
+    "sentences": 115,
+    "retrieval_seconds": 0.453,
+    "seconds": 313.581
+  },
+  {
+    "doc": "Emotet Strikes Again  LNK File Leads to Domain Wide Ransomware  The DFIR Report",
+    "sentences": 171,
+    "retrieval_seconds": 0.758,
+    "seconds": 610.254
+  },
+  {
+    "doc": "EvilExtractor  AllinOne Stealer",
+    "sentences": 66,
+    "retrieval_seconds": 0.57,
+    "seconds": 118.605
+  },
+  {
+    "doc": "Fantasy  a new Agrius wiper deployed through a supplychain attack",
+    "sentences": 124,
+    "retrieval_seconds": 0.658,
+    "seconds": 265.032
+  },
+  {
+    "doc": "FedEx Phishing Campaign Abusing TrustedForm and PAAY",
+    "sentences": 54,
+    "retrieval_seconds": 0.59,
+    "seconds": 206.805
+  },
+  {
+    "doc": "Hafniuminspired cyberattacks neutralized by AI",
+    "sentences": 59,
+    "retrieval_seconds": 0.512,
+    "seconds": 299.635
+  },
+  {
+    "doc": "LAPSUS Recent techniques tactics and procedures",
+    "sentences": 54,
+    "retrieval_seconds": 0.451,
+    "seconds": 149.031
+  },
+  {
+    "doc": "LockBit 20 How This RaaS Operates and How to Protect Against It",
+    "sentences": 154,
+    "retrieval_seconds": 0.655,
+    "seconds": 288.416
+  },
+  {
+    "doc": "Malicious OAuth applications used to compromise email servers and spread spam  Microsoft Security Blog",
+    "sentences": 97,
+    "retrieval_seconds": 0.565,
+    "seconds": 328.461
+  },
+  {
+    "doc": "Malware Analysis LummaC2 Stealer",
+    "sentences": 86,
+    "retrieval_seconds": 0.521,
+    "seconds": 197.729
+  },
+  {
+    "doc": "Malware Spotlight Camaro Dragons TinyNote Backdoor",
+    "sentences": 85,
+    "retrieval_seconds": 0.489,
+    "seconds": 334.941
+  },
+  {
+    "doc": "Nefilim Ransomware",
+    "sentences": 67,
+    "retrieval_seconds": 0.801,
+    "seconds": 260.543
+  },
+  {
+    "doc": "New Horabot campaign targets the Americas",
+    "sentences": 137,
+    "retrieval_seconds": 0.506,
+    "seconds": 331.893
+  },
+  {
+    "doc": "Not just an infostealer Gopuram backdoor deployed through 3CX supply chain attack",
+    "sentences": 62,
+    "retrieval_seconds": 0.446,
+    "seconds": 171.204
+  },
+  {
+    "doc": "NotPetya Technical Analysis  A Triple Threat File Encryption MFT Encryption Credential Theft",
+    "sentences": 137,
+    "retrieval_seconds": 0.722,
+    "seconds": 323.46
+  },
+  {
+    "doc": "Operation Spalax Targeted malware attacks in Colombia",
+    "sentences": 209,
+    "retrieval_seconds": 0.485,
+    "seconds": 401.534
+  },
+  {
+    "doc": "Rorschach  A New Sophisticated and Fast Ransomware  Check Point Research",
+    "sentences": 117,
+    "retrieval_seconds": 0.698,
+    "seconds": 240.911
+  },
+  {
+    "doc": "SOC Team Essentials  How to Investigate and Track the 8220 Gang Cloud Threat",
+    "sentences": 49,
+    "retrieval_seconds": 0.606,
+    "seconds": 100.545
+  },
+  {
+    "doc": "StopRansomware Royal Ransomware",
+    "sentences": 44,
+    "retrieval_seconds": 0.431,
+    "seconds": 124.832
+  },
+  {
+    "doc": "Take a NetWalk on the Wild Side",
+    "sentences": 188,
+    "retrieval_seconds": 1.075,
+    "seconds": 327.397
+  },
+  {
+    "doc": "Threat Assessment Black Basta Ransomware",
+    "sentences": 124,
+    "retrieval_seconds": 0.661,
+    "seconds": 250.636
+  },
+  {
+    "doc": "Tomiris called they want their Turla malware back",
+    "sentences": 1,
+    "retrieval_seconds": 0.39,
+    "seconds": 8.021
+  },
+  {
+    "doc": "Understanding DNS attacks Identifying and patching vulnerabilities  Snyk",
+    "sentences": 103,
+    "retrieval_seconds": 0.432,
+    "seconds": 200.459
+  },
+  {
+    "doc": "eSentire Threat Intelligence Malware Analysis BatLoader",
+    "sentences": 153,
+    "retrieval_seconds": 0.751,
+    "seconds": 395.73
+  }
+]

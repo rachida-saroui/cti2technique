@@ -1,0 +1,26 @@
+# Run outputs and logs
+outputs/
+logs/*
+!logs/.gitkeep
+
+# Downloaded data (scripts/download_data.sh)
+data
+
+# Model weights
+models/
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+# no trailing slash: .venv may be a symlink
+.venv
+
+# Editors, notebooks
+.ipynb_checkpoints/
+.DS_Store
+.env

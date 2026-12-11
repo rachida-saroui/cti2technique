@@ -1,0 +1,206 @@
+[
+  {
+    "doc": "intel471_2021-07-14_how-cybercriminals-create-turbulence-for",
+    "sentences": 42,
+    "retrieval_seconds": 0.122,
+    "seconds": 314.753
+  },
+  {
+    "doc": "intel471_2021-07-28_ransomware-as-a-service-fivehands",
+    "sentences": 48,
+    "retrieval_seconds": 0.198,
+    "seconds": 129.947
+  },
+  {
+    "doc": "intel471_2021-08-18_information-stealer-ransomware-account-takeover",
+    "sentences": 45,
+    "retrieval_seconds": 0.109,
+    "seconds": 207.6
+  },
+  {
+    "doc": "intel471_2021-08-23_shinyhunters-data-breach-mitre-attack",
+    "sentences": 40,
+    "retrieval_seconds": 0.148,
+    "seconds": 115.698
+  },
+  {
+    "doc": "intel471_2021-09-09_groove-gang-ransomware-babuk-revil",
+    "sentences": 192,
+    "retrieval_seconds": 0.286,
+    "seconds": 543.235
+  },
+  {
+    "doc": "intel471_2021-09-30_public-sector-cybersecurity-threats-2021",
+    "sentences": 29,
+    "retrieval_seconds": 0.098,
+    "seconds": 63.964
+  },
+  {
+    "doc": "intel471_2021-11-02_shipping-companies-ransomware-credentials",
+    "sentences": 34,
+    "retrieval_seconds": 0.143,
+    "seconds": 193.017
+  },
+  {
+    "doc": "intel471_2021-12-09_emotet-returns-december-2021",
+    "sentences": 98,
+    "retrieval_seconds": 0.291,
+    "seconds": 248.991
+  },
+  {
+    "doc": "lab52_2020-08-26_a-twisted-malware-infection-chain",
+    "sentences": 34,
+    "retrieval_seconds": 0.228,
+    "seconds": 128.863
+  },
+  {
+    "doc": "lab52_2021-04-29_chimera-apt-updates-on-its",
+    "sentences": 44,
+    "retrieval_seconds": 0.159,
+    "seconds": 130.254
+  },
+  {
+    "doc": "lab52_2021-05-17_literature-lover-targeting-colombia-with",
+    "sentences": 26,
+    "retrieval_seconds": 0.119,
+    "seconds": 103.553
+  },
+  {
+    "doc": "lab52_2021-07-05_quick-review-of-babuk-ransomware",
+    "sentences": 33,
+    "retrieval_seconds": 0.137,
+    "seconds": 72.409
+  },
+  {
+    "doc": "lab52_2022-01-10_tokyox-dll-side-loading-an",
+    "sentences": 59,
+    "retrieval_seconds": 0.134,
+    "seconds": 219.406
+  },
+  {
+    "doc": "lab52_2022-01-12_tokyox-dll-side-loading-an",
+    "sentences": 40,
+    "retrieval_seconds": 0.134,
+    "seconds": 174.402
+  },
+  {
+    "doc": "lab52_2022-01-24_new-transparentribe-operation-targeting-india",
+    "sentences": 70,
+    "retrieval_seconds": 0.157,
+    "seconds": 191.701
+  },
+  {
+    "doc": "proofpoint_2021-10-28_ta575-uses-squid-game-lures",
+    "sentences": 33,
+    "retrieval_seconds": 0.103,
+    "seconds": 102.969
+  },
+  {
+    "doc": "proofpoint_2021-11-18_triple-threat-north-korea-aligned",
+    "sentences": 21,
+    "retrieval_seconds": 0.095,
+    "seconds": 211.375
+  },
+  {
+    "doc": "proofpoint_2021-11-30_high-volume-german-phishing-campaign",
+    "sentences": 46,
+    "retrieval_seconds": 0.113,
+    "seconds": 123.478
+  },
+  {
+    "doc": "proofpoint_2021-12-07_university-targeted-credential-phishing-campaigns",
+    "sentences": 46,
+    "retrieval_seconds": 0.115,
+    "seconds": 131.736
+  },
+  {
+    "doc": "proofpoint_2021-12-09_holiday-feelin-ta575-brings-warm",
+    "sentences": 40,
+    "retrieval_seconds": 0.123,
+    "seconds": 93.99
+  },
+  {
+    "doc": "proofpoint_2021-12-13_tinynuke-banking-malware-targets-french",
+    "sentences": 69,
+    "retrieval_seconds": 0.179,
+    "seconds": 158.909
+  },
+  {
+    "doc": "proofpoint_2022-01-27_oivavoii-active-malicious-hybrid-cloud",
+    "sentences": 43,
+    "retrieval_seconds": 0.12,
+    "seconds": 131.722
+  },
+  {
+    "doc": "proofpoint_2022-02-03_mfa-psa-oh-my",
+    "sentences": 62,
+    "retrieval_seconds": 0.149,
+    "seconds": 219.552
+  },
+  {
+    "doc": "quoteintelligence_2021-02-16_dns-over-https-doh",
+    "sentences": 56,
+    "retrieval_seconds": 0.163,
+    "seconds": 143.795
+  },
+  {
+    "doc": "quoteintelligence_2021-04-28_us-sanctions-against-russias-cyber",
+    "sentences": 68,
+    "retrieval_seconds": 0.325,
+    "seconds": 126.477
+  },
+  {
+    "doc": "quoteintelligence_2021-05-20_how-the-demise-of-third",
+    "sentences": 65,
+    "retrieval_seconds": 0.198,
+    "seconds": 120.868
+  },
+  {
+    "doc": "quoteintelligence_2021-06-30_daily-operations-of-a-nigerian",
+    "sentences": 130,
+    "retrieval_seconds": 0.389,
+    "seconds": 299.906
+  },
+  {
+    "doc": "zscaler_2021-09-09_cloudfall-targets-researchers-and-scientists",
+    "sentences": 156,
+    "retrieval_seconds": 0.223,
+    "seconds": 387.478
+  },
+  {
+    "doc": "zscaler_2021-09-28_squirrelwaffle-new-loader-delivering-cobalt",
+    "sentences": 142,
+    "retrieval_seconds": 0.655,
+    "seconds": 524.255
+  },
+  {
+    "doc": "zscaler_2021-10-08_new-trickbot-and-bazarloader-campaigns",
+    "sentences": 87,
+    "retrieval_seconds": 0.219,
+    "seconds": 194.959
+  },
+  {
+    "doc": "zscaler_2021-10-15_atomsilo-ransomware-enters-league-double",
+    "sentences": 67,
+    "retrieval_seconds": 0.262,
+    "seconds": 166.925
+  },
+  {
+    "doc": "zscaler_2021-10-22_new-multiloginbot-phishing-campaign",
+    "sentences": 71,
+    "retrieval_seconds": 0.196,
+    "seconds": 173.721
+  },
+  {
+    "doc": "zscaler_2021-11-05_spike-danabot-malware-activity",
+    "sentences": 75,
+    "retrieval_seconds": 0.269,
+    "seconds": 179.806
+  },
+  {
+    "doc": "zscaler_2021-11-16_return-emotet-malware",
+    "sentences": 44,
+    "retrieval_seconds": 0.331,
+    "seconds": 106.081
+  }
+]

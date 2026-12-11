@@ -1,0 +1,9 @@
+system,d_micro,d_micro_ci,d_macro,d_macro_ci,llama_micro
+AnnoCTR Qwen3.8 - Gemma 4,1.0,"[-1.6, 3.6]",2.0,"[-1.3, 5.6]",
+AnnoCTR Qwen3.8 - Foundation-Sec,21.7,"[18.0, 25.4]",20.5,"[15.4, 26.4]",
+TRAM2 Qwen3.8 - Gemma 4,1.9,"[0.5, 3.3]",1.7,"[0.3, 3.3]",
+TRAM2 Qwen3.8 - Foundation-Sec,18.1,"[16.3, 19.9]",15.6,"[13.5, 17.8]",
+CTI-HAL Qwen3.8 - Gemma 4,2.9,"[-0.5, 6.0]",1.2,"[-2.2, 4.6]",
+CTI-HAL Qwen3.8 - Foundation-Sec,19.0,"[16.0, 21.7]",15.5,"[11.6, 19.1]",
+AnnoCTR Foundation-Sec - Llama-3.1-8B,1.1,"[-1.0, 3.1]",1.2,"[-1.0, 3.4]",38.9
+TRAM2 Foundation-Sec - Llama-3.1-8B,-1.7,"[-3.4, -0.2]",-1.4,"[-2.9, 0.1]",36.0
